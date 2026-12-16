@@ -7,8 +7,12 @@
 #   sh tests/run_example.sh            # lists the available examples
 #
 # The comparison covers the two files that carry the result of a run:
-#   RESULTS/InferredAncestralProteins.txt  the ancestral sequences
-#   RESULTS/LocalResultsLikelihood.txt     the per-site and total likelihoods
+#   RESULTS/InferredAncestralProteins.txt  the ancestral sequences, compared
+#                                          exactly: the tree and the sequences
+#                                          hold no floating-point numbers
+#   RESULTS/LocalResultsLikelihood.txt     the per-site and total likelihoods,
+#                                          compared with a small tolerance (see
+#                                          compare_numeric.pl)
 # The rest of RESULTS is intermediate output from Prot_evol and codeml, some of
 # which records timings and paths, so it is not compared.
 set -eu
@@ -60,20 +64,36 @@ else
 fi
 
 status=0
+
+compare_exactly() {
+	if cmp -s "$work/RESULTS/$1" "$reference/$1"; then
+		printf 'ok: %s RESULTS/%s matches the reference output\n' "$example" "$1"
+	else
+		echo "FAIL: $example RESULTS/$1 differs from the reference output"
+		echo "---- first 20 differing lines ----"
+		diff "$reference/$1" "$work/RESULTS/$1" | head -20 || true
+		status=1
+	fi
+}
+
+compare_numerically() {
+	if perl "$repo/tests/compare_numeric.pl" "$reference/$1" "$work/RESULTS/$1"; then
+		printf 'ok: %s RESULTS/%s matches the reference output\n' "$example" "$1"
+	else
+		echo "FAIL: $example RESULTS/$1 differs from the reference output"
+		status=1
+	fi
+}
+
 for f in InferredAncestralProteins.txt LocalResultsLikelihood.txt; do
 	if [ ! -f "$work/RESULTS/$f" ]; then
 		echo "FAIL: $example produced no RESULTS/$f"
 		status=1
-		continue
-	fi
-	if cmp -s "$work/RESULTS/$f" "$reference/$f"; then
-		printf 'ok: %s RESULTS/%s matches the reference output\n' "$example" "$f"
-	else
-		echo "FAIL: $example RESULTS/$f differs from the reference output"
-		echo "---- first 20 differing lines ----"
-		diff "$reference/$f" "$work/RESULTS/$f" | head -20 || true
-		status=1
 	fi
 done
+[ "$status" -eq 0 ] || exit 1
+
+compare_exactly InferredAncestralProteins.txt
+compare_numerically LocalResultsLikelihood.txt
 
 exit $status

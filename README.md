@@ -78,15 +78,23 @@ sh tests/run_example.sh               # list the available examples
 `run_example.sh` runs the example in a scratch directory and compares two files with the
 reference output committed under `examples/`:
 
-| File | Contents |
-| --- | --- |
-| `RESULTS/InferredAncestralProteins.txt` | the reconstructed ancestral sequences |
-| `RESULTS/LocalResultsLikelihood.txt` | the per-site and total likelihoods |
+| File | Contents | Compared |
+| --- | --- | --- |
+| `RESULTS/InferredAncestralProteins.txt` | the reconstructed ancestral sequences | exactly |
+| `RESULTS/LocalResultsLikelihood.txt` | the per-site and total likelihoods | with a tolerance |
 
-A run is deterministic, so these are reproduced exactly. The rest of `RESULTS/` is
-intermediate output from `Prot_evol` and `codeml`, some of it recording timings and paths,
-so it is not compared. If you change the models or the pipeline on purpose, regenerate the
-reference output and commit it along with the change.
+The tree and the sequences contain no floating-point numbers, so they have to match
+exactly. Likelihoods do not: they are sums of many floating-point operations, and a
+compiler may contract or reorder those, so the same source gives results that differ in the
+last digits from one platform or compiler to the next. `tests/compare_numeric.pl`
+therefore allows a difference of `1e-4 + 1e-7 * |value|`, which absorbs that noise while
+staying orders of magnitude tighter than any real change to the models or the pipeline.
+Everything else in the file — the order of the lines, the labels, whether a number is still
+a number — has to match exactly.
+
+The rest of `RESULTS/` is intermediate output from `Prot_evol` and `codeml`, some of it
+recording timings and paths, so it is not compared. If you change the models or the
+pipeline on purpose, regenerate the reference output and commit it along with the change.
 
 ## Documentation
 
