@@ -1,0 +1,30 @@
+#NEXUS
+
+[
+
+Dataset per site, site 96
+
+]
+
+Begin data;
+Dimensions ntax=5 nchar=1;
+        Format datatype=protein gap=- missing=? matchchar=.;
+        Matrix
+1SRN_A  A
+RNAS1_1  A
+RNAS1_2  A
+RNAS1_M  D
+RNS1B_R  D
+	        ;
+End;
+
+
+BEGIN TREES;
+	TREE part_1 = (((RNAS1_1: 0.173701, RNAS1_2: 0.095457): 0.103573, (RNAS1_M: 0.099046, RNS1B_R: 0.218368): 0.124267): 0.097013, 1SRN_A: 0.104291);
+
+END;
+
+BEGIN ASSUMPTIONS;
+	CHARSET span_1 = 1-1;
+
+END;

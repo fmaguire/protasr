@@ -8,19 +8,28 @@ We have developed a set of structurally constrained substitution (SCS) models of
 
 ProtASR applies these SCS models to perform a fast and accurate inference of ancestral protein sequences. The resulting ancestral proteins are more realistic than those generated with empirical substitution models and other SCS models.
 
-## Versions
+## Alignments and PDB sequences
 
-| Version | Use when |
-| --- | --- |
-| **A** (`ProtASR_vsA`) | The alignment has the same length as the PDB sequence. |
-| **B** (`ProtASR_vsB`) | The alignment length differs from the PDB sequence, but one sequence of the alignment is the PDB sequence (gaps can be included). |
+The alignment does not have to have the same length as the PDB sequence. Each
+alignment column that corresponds to a residue of the structure is modelled with
+the site-specific SCS model built for it; any column with no corresponding
+residue is modelled with the empirical matrix named by `*MATRIX` instead,
+because it has no structural information. *Prot_evol* works the correspondence
+out and records it in a `.map` file.
 
-Each version has the same layout:
+If one sequence of the alignment *is* the sequence of the PDB file, name it with
+a `PDBtaxa=` line in the Nexus file (see the [manual](doc/manual.md)). That is
+optional: it makes ProtASR cross-check the alignment against the sequence read
+from the PDB file, which catches a mismatched alignment/structure pair before the
+inference starts. The reconstruction itself is the same either way.
+
+Earlier releases shipped this as two separate programs, version A for equal
+lengths and version B for differing lengths. They are now one program, which
+covers both cases.
 
 | Folder | Contents |
 | --- | --- |
 | `src/` | Source code and scripts |
-| `bin/` | Prebuilt copies for Debian Linux and Mac OS X 10.10.5 |
 | `examples/` | Practical examples with input and output files |
 
 ## Installation
@@ -33,12 +42,12 @@ The makefiles use `gcc` for Prot_evol and `cc` for PAML. To use a different comp
 
 ## Quick start
 
-ProtASR runs from a working directory that holds both the program and your input files. For example, to run the `Rubredoxins` example with version A:
+ProtASR runs from a working directory that holds both the program and your input files. For example, to run the `Rubredoxins` example:
 
 ```sh
 mkdir my_run
-cp -r ProtASR_vsA/src/* my_run/
-cp ProtASR_vsA/examples/Rubredoxins_Input/* my_run/
+cp -r src/* my_run/
+cp examples/Rubredoxins_input/* my_run/
 cd my_run
 make all
 perl ProtASR_main.pl Settings.txt
@@ -58,8 +67,8 @@ Each run deletes any existing `RESULTS` folder, so rename it first to keep earli
 
 - [Manual](doc/manual.md): settings, input formats, output files and troubleshooting. We recommend reading it before using ProtASR.
 - [Annotated example run](doc/example-run.md): what ProtASR prints at each step.
-- [Prot_evol](ProtASR_vsA/src/Prot_evol_src/README.md): the program that computes the SCS models.
-- [PAML compilation notes](ProtASR_vsA/src/PAML_src/README.md)
+- [Prot_evol](src/Prot_evol_src/README.md): the program that computes the SCS models.
+- [PAML compilation notes](src/PAML_src/README.md)
 
 ## References
 
@@ -87,4 +96,4 @@ This program is free software; you can redistribute it and/or modify it under th
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-A copy of version 3 of the license is included in [license/gpl-3.0.md](license/gpl-3.0.md). You can also write to the Free Software Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
+A copy of version 3 of the license is included in [LICENSE](LICENSE). You can also write to the Free Software Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.

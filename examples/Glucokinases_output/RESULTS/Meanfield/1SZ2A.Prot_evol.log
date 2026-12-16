@@ -1,0 +1,47 @@
+Program Prot_evol, author Ugo Bastolla (CSIC-UAM) ubastolla@cbm.csic.es
+It simulates protein evolution with selection on the thermodynamic stability of the folded state and the conservation of the native structure and it computes site-specific substitution matrices (frequencies and exchangeability) according to different structure- and stability-constrained models of protein evolution. It optionally performs simulations of protein evolution with stability constraints and predicts the stability change of all possible DNA mutations.
+
+5 aligned sequences L_ali=332 read in Glucokinases_Aln_Tree.nex.fas
+PDB: 1SZ2.pdb A DeltaG/T= -105.23 printed in file 1SZ2A_DeltaG.dat
+Temperature with minimum DG: T=0.72
+Statistics of misfolded state printed in 1SZ2A_Threading.dat
+DG= -105.2 E_nat= -177.7 G_misf= -72.44 G_unf= -21.58
+Writing DeltaG of multiple sequence alignment Glucokinases_Aln_Tree.nex.fas in Glucokinases_Aln_Tree.nex.fas.1SZ2A.DeltaG
+5 stable and 0 unstable proteins found in Glucokinases_Aln_Tree.nex.fas Mean DG: -102.7
+unstable proteins will be eliminated for site-specific frequency and entropy computation
+# Structure that confers maximum stability to the MSA: 1SZ2A (0) 5 stable seq. Mean DG: -102.73
+Drawing DNA sequence from AA sequence
+Regularization= 0.02(1-Mean(entropy)/ln(Naa))=0.02, Entr=0
+Target protein structure: 1SZ2A 332 residues 319 structured 13 dis.
+332 MSA columns, 0 PDB residues have no associated column
+Stability model based on contact interactions, parameters:
+Temperature: 0.5
+Conformational entropy unfolded: 0.065 L
+Conformational entropy misfolded: 0.065 L + 0.000
+Misfolding model REM= 2
+Coefficient of secondary structure free energy: 0
+
+Average entropy of the MSA: 0.17
+Sequence entropy from alignment printed in 1SZ2A_entropy.dat
+Mean hydroph. from alignment printed in 1SZ2A_hydrophobicity.dat
+Summary results printed in file 1SZ2A_SSCPE_summary.dat
+Stability and structure constrained (SSC) site-specific substitution processes
+# Global a.a. frequencies computed from mutation model optimized from the data
+# Nucleotide frequencies:  A 0.249 T 0.256 G 0.295 C 0.200 trasition-transversion ratio: 1.000 CpG ratio: 2.000Double nucleotide mutations: 0.000
+# Number of free parameters: 4+1
+Printing site-specific amino acid frequencies in 1SZ2A_SSCPE_WT_AA_profiles.txt
+# Exchangeability such that Mean FLUX as JTT model
+Printing global exchangeability matrix of type JTT F in 1SZ2A_SSCPE_WT_exchangeability_global_JTT_FLUX.txt
+Printing site-specific exchangeability matrices of type JTT F in 1SZ2A_SSCPE_WT_exchangeability_sites_JTT_FLUX.txt
+Printing rates of all positions in 1SZ2A_SSCPE_WT_rate_profile.dat
+Mean-field model computed with optimized Lambda= 0.924
+Printing site-specific amino acid frequencies in 1SZ2A_SSCPE_MF_AA_profiles.txt
+# Exchangeability such that Mean FLUX as JTT model
+Printing global exchangeability matrix of type JTT F in 1SZ2A_SSCPE_MF_exchangeability_global_JTT_FLUX.txt
+Printing site-specific exchangeability matrices of type JTT F in 1SZ2A_SSCPE_MF_exchangeability_sites_JTT_FLUX.txt
+Printing rates of all positions in 1SZ2A_SSCPE_MF_rate_profile.dat
+
+Selection Models:
+Stability constrained:  wild-type (WT) DDG  Mean-field (MF)
+
+Site-specific amino-acid frequencies and exchangeability matrices have been computed and printed

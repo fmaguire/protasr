@@ -1,0 +1,27 @@
+# PDB= "1R0FA" L_seq= 54 DG_wt= -20.7 /L= -0.384 hydro= 0.095
+# 54 residues in PDB sequence, 53 structured 1 disordered
+# Loc.interactions: 0.000 T= 0.50 SC=0.065 SU= 0.065 REM= 2 T_freezing= 1.51
+# 43 stable aligned sequences read in file Rubredoxins_Aln_Tree.nex.fas Mean DG: -14.95
+# PDB seq in MSA: 11
+# Mapping written in 1R0FA_Rubredoxins_Aln_Tree.nex.map
+# Mean seq. identity between PDB seq and MSA: 0.451
+# 0 columns in MSA, 7 PDB res. do not have associated col.
+# MSA profiles regularized as f_ia=(n(MSA_ia)+REG*f_a)/N  initial REG=0.020
+# Entropy per site of the alignment: 1.129
+# Regularized entropy per site: 1.227
+# Lambda is obtained maximizing log(likelihood)-Reg*Lambda^2
+# Lambda determined by solving for zero derivative
+# Regularization parameter optimized by mazimizing dlik/dREG initial value= 0.02
+# KL(Reg.obs,mod): -likelihood(Reg|model)-Entropy(Reg)
+# KL(mod,Reg.obs): -likelihood(model|Reg)-Entropy(mod)
+# Global a.a. frequencies computed from mutation model optimized from the data
+# Nucleotide frequencies:  A 0.249 T 0.246 G 0.302 C 0.202 trasition-transversion ratio: 1.000 CpG ratio: 2.000Double nucleotide mutations: 0.050
+# Number of free parameters: 5+1
+# Adopted substitution matrix: JTT
+# Model Lambda0 Lambda1 lik(MSA) KL(mod,reg.obs) KL(reg.obs,mod) -score KL(mod,mut) entropy(mod) DG Tf h
+mut	0.0000	0.0000	-2.816	1.590	2.426	4.015	0.000	2.858	9.3	1.71	0.119
+WT	0.8759	0.0000	-2.497	1.281	2.180	3.461	0.168	2.676	-32.3	2.19	0.159
+nat	0.1349	0.0000	-2.784	1.558	2.438	3.996	0.011	2.868	-152.1	0.00	0.140
+MF	0.6226	0.0000	-2.703	1.481	2.296	3.776	0.084	2.783	-8.3	1.74	0.124
+# Optimal model:
+WT	0.8759	0.0000	-2.497	1.281	2.180	3.461	0.168	2.676	-32.3	2.19	0.159

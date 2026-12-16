@@ -1,0 +1,752 @@
+Supplemental results for CODEML (seqf: DNAK_2_MAFFT22.nex_155.nex  treef: OptimizedTreeFile.tre)
+
+
+TREE #  1
+
+Ancestral reconstruction by AAML.
+
+((((((((((((DNAK_ECOLI_3_603: 0.020613, DNAK_SALTY_3_603: 0.012593): 0.036618, (DNAK_BUCAI_4_604: 0.115101, DNAK_BUCBP_4_604: 0.171452): 0.151796): 0.085013, DNAK_VIBCH_4_603: 0.190324): 0.033077, DNAK_HAEIN_3_602: 0.141154): 0.173789, DNAK_COXBU_4_609: 0.193869): 0.052747, (DNAK_HELPY_3_599: 0.226444, DNAK_CAMJE_4_600: 0.187942): 0.137245): 0.048952, (DNAK_RICPR_4_598: 0.206152, (DNAK_RHIME_4_601: 0.145676, DNAK_CAUCR_4_598: 0.195347): 0.031634): 0.073347): 0.065940, (DNAK_CLOPE_4_575: 0.292340, (DNAK_LISMO_4_574: 0.105651, ((DNAK_BACSU_3_573: 0.086566, DNAK_BACST_3_572: 0.141200): 0.083702, (DNAK_LACLC_4_574: 0.035336, (DNAK_STRPY_4_574: 0.034094, (DNAK_STRMU_4_575: 0.101865, DNAK_STRPN_4_574: 0.030179): 0.015102): 0.144856): 0.074936): 0.049164): 0.216677): 0.081649): 0.023869, (DNAK_BORBU_4_599: 0.188021, DNAK_TREPA_4_598: 0.179838): 0.091769): 0.049505, (((DNAK_CHLTR_9_602: 0.027292, DNAK_CHLMU_9_602: 0.030833): 0.070119, DNAK_CHLPN_10_603: 0.094026): 0.344926, (DNAK_AQUAE_8_606: 0.339815, (((DNAK_MYCGE_8_593: 0.051014, DNAK_MYCPN_8_586: 0.001574): 0.613348, DNAK_THETH_4_597: 0.347858): 0.070877, ((DNAK_THEMA_8_586: 0.372520, DNAK_THEAC_4_581: 0.339222): 0.104394, (DNAK_CYACA_4_599: 0.235170, (DNAK_GUITH_4_599: 0.155040, (DNAK_PORPU_4_597: 0.169152, DNAK_PAVLU_4_601: 0.268110): 0.039045): 0.101855): 0.153871): 0.072263): 0.068281): 0.093008): 0.040282): 0.139915, (DNAK_MYCTU_3_582: 0.030380, DNAK_MYCLE_3_583: 0.021714): 0.202938): 0.494878, HSP71_HUMAN: 0.095985);
+
+((((((((((((1, 2), (4, 5)), 6), 3), 7), (8, 9)), (12, (10, 11))), (24, (21, ((19, 20), (15, (18, (16, 17))))))), (13, 14)), (((25, 26), 27), (28, (((36, 37), 35), ((33, 34), (32, (30, (29, 31)))))))), (22, 23)), 38);
+
+  39..40   40..41   41..42   42..43   43..44   44..45   45..46   46..47   47..48   48..49   49..50   50..1    50..2    49..51   51..4    51..5    48..6    47..3    46..7    45..52   52..8    52..9    44..53   53..12   53..54   54..10   54..11   43..55   55..24   55..56   56..21   56..57   57..58   58..19   58..20   57..59   59..15   59..60   60..18   60..61   61..16   61..17   42..62   62..13   62..14   41..63   63..64   64..65   65..25   65..26   64..27   63..66   66..28   66..67   67..68   68..69   69..36   69..37   68..35   67..70   70..71   71..33   71..34   70..72   72..32   72..73   73..30   73..74   74..29   74..31   40..75   75..22   75..23   39..38 
+
+tree with node labels for Rod Page's TreeView
+((((((((((((1_DNAK_ECOLI_3_603, 2_DNAK_SALTY_3_603) 50 , (4_DNAK_BUCAI_4_604, 5_DNAK_BUCBP_4_604) 51 ) 49 , 6_DNAK_VIBCH_4_603) 48 , 3_DNAK_HAEIN_3_602) 47 , 7_DNAK_COXBU_4_609) 46 , (8_DNAK_HELPY_3_599, 9_DNAK_CAMJE_4_600) 52 ) 45 , (12_DNAK_RICPR_4_598, (10_DNAK_RHIME_4_601, 11_DNAK_CAUCR_4_598) 54 ) 53 ) 44 , (24_DNAK_CLOPE_4_575, (21_DNAK_LISMO_4_574, ((19_DNAK_BACSU_3_573, 20_DNAK_BACST_3_572) 58 , (15_DNAK_LACLC_4_574, (18_DNAK_STRPY_4_574, (16_DNAK_STRMU_4_575, 17_DNAK_STRPN_4_574) 61 ) 60 ) 59 ) 57 ) 56 ) 55 ) 43 , (13_DNAK_BORBU_4_599, 14_DNAK_TREPA_4_598) 62 ) 42 , (((25_DNAK_CHLTR_9_602, 26_DNAK_CHLMU_9_602) 65 , 27_DNAK_CHLPN_10_603) 64 , (28_DNAK_AQUAE_8_606, (((36_DNAK_MYCGE_8_593, 37_DNAK_MYCPN_8_586) 69 , 35_DNAK_THETH_4_597) 68 , ((33_DNAK_THEMA_8_586, 34_DNAK_THEAC_4_581) 71 , (32_DNAK_CYACA_4_599, (30_DNAK_GUITH_4_599, (29_DNAK_PORPU_4_597, 31_DNAK_PAVLU_4_601) 74 ) 73 ) 72 ) 70 ) 67 ) 66 ) 63 ) 41 , (22_DNAK_MYCTU_3_582, 23_DNAK_MYCLE_3_583) 75 ) 40 , 38_HSP71_HUMAN) 39 ;
+
+Nodes 39 to 75 are ancestral
+
+(1) Marginal reconstruction of ancestral sequences
+(eqn. 4 in Yang et al. 1995 Genetics 141:1641-1650).
+
+Prob distribs at nodes, those with p < 0.001 not listed
+
+Prob distribution at node 39, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.001) R(0.001) N(0.001) D(0.001) C(0.009) Q(0.002) E(0.000) G(0.000) H(0.022) I(0.005) L(0.100) K(0.000) M(0.003) F(0.147) P(0.002) S(0.007) T(0.001) W(0.005) Y(0.689) V(0.004) 
+
+Prob distribution at node 40, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.981) K(0.000) M(0.001) F(0.014) P(0.000) S(0.000) T(0.000) W(0.001) Y(0.002) V(0.000) 
+
+Prob distribution at node 41, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.999) K(0.000) M(0.001) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 42, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 43, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.999) K(0.000) M(0.001) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 44, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.998) K(0.000) M(0.002) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 45, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.969) K(0.000) M(0.031) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 46, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.002) L(0.477) K(0.000) M(0.520) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 47, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.018) L(0.442) K(0.000) M(0.539) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.001) 
+
+Prob distribution at node 48, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.010) L(0.447) K(0.000) M(0.542) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.001) 
+
+Prob distribution at node 49, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.003) L(0.955) K(0.000) M(0.041) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 50, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 51, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.021) L(0.954) K(0.000) M(0.023) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.002) 
+
+Prob distribution at node 52, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.997) K(0.000) M(0.003) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 53, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.999) K(0.000) M(0.001) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 54, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.003) L(0.995) K(0.000) M(0.001) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 55, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.001) L(0.989) K(0.000) M(0.005) F(0.001) P(0.001) S(0.001) T(0.001) W(0.000) Y(0.000) V(0.001) 
+
+Prob distribution at node 56, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 57, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 58, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 59, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.998) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 60, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(1.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 61, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(1.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 62, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 63, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.993) K(0.000) M(0.007) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 64, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.002) K(0.000) M(0.998) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 65, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(1.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 66, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.997) K(0.000) M(0.003) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 67, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.001) L(0.994) K(0.000) M(0.003) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.001) 
+
+Prob distribution at node 68, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.038) R(0.000) N(0.000) D(0.000) C(0.001) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.073) L(0.745) K(0.000) M(0.020) F(0.004) P(0.004) S(0.008) T(0.007) W(0.001) Y(0.000) V(0.098) 
+
+Prob distribution at node 69, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(1.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 70, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.001) L(0.998) K(0.000) M(0.001) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 71, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.999) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 72, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.009) L(0.986) K(0.000) M(0.002) F(0.001) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.001) 
+
+Prob distribution at node 73, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.997) K(0.000) M(0.000) F(0.002) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 74, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.990) K(0.000) M(0.000) F(0.007) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.002) V(0.000) 
+
+Prob distribution at node 75, by site
+
+   site  Freq   Data
+
+      1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob of best state at each node, listed by site
+
+   site   Freq   Data: 
+
+   1      1   LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: Y(0.689) L(0.981) L(0.999) L(1.000) L(0.999) L(0.998) L(0.969) M(0.520) M(0.539) M(0.542) L(0.955) L(1.000) L(0.954) L(0.997) L(0.999) L(0.995) L(0.989) L(1.000) L(1.000) L(1.000) L(0.998) A(1.000) A(1.000) L(1.000) L(0.993) M(0.998) M(1.000) L(0.997) L(0.994) L(0.745) I(1.000) L(0.998) L(0.999) L(0.986) L(0.997) L(0.990) L(1.000) 
+
+Summary of changes along branches.
+Check root of tree for directions of change.
+
+Branch 1:   39..40
+
+	   1 Y 0.689 -> L 0.981
+
+
+Branch 2:   40..41
+
+
+
+Branch 3:   41..42
+
+
+
+Branch 4:   42..43
+
+
+
+Branch 5:   43..44
+
+
+
+Branch 6:   44..45
+
+
+
+Branch 7:   45..46
+
+	   1 L 0.969 -> M 0.520
+
+
+Branch 8:   46..47
+
+
+
+Branch 9:   47..48
+
+
+
+Branch 10:   48..49
+
+	   1 M 0.542 -> L 0.955
+
+
+Branch 11:   49..50
+
+
+
+Branch 12:   50..1  (DNAK_ECOLI_3_603) 
+
+
+
+Branch 13:   50..2  (DNAK_SALTY_3_603) 
+
+
+
+Branch 14:   49..51
+
+
+
+Branch 15:   51..4  (DNAK_BUCAI_4_604) 
+
+
+
+Branch 16:   51..5  (DNAK_BUCBP_4_604) 
+
+	   1 L 0.954 -> I
+
+
+Branch 17:   48..6  (DNAK_VIBCH_4_603) 
+
+
+
+Branch 18:   47..3  (DNAK_HAEIN_3_602) 
+
+	   1 M 0.539 -> I
+
+
+Branch 19:   46..7  (DNAK_COXBU_4_609) 
+
+
+
+Branch 20:   45..52
+
+
+
+Branch 21:   52..8  (DNAK_HELPY_3_599) 
+
+
+
+Branch 22:   52..9  (DNAK_CAMJE_4_600) 
+
+
+
+Branch 23:   44..53
+
+
+
+Branch 24:   53..12 (DNAK_RICPR_4_598) 
+
+
+
+Branch 25:   53..54
+
+
+
+Branch 26:   54..10 (DNAK_RHIME_4_601) 
+
+
+
+Branch 27:   54..11 (DNAK_CAUCR_4_598) 
+
+	   1 L 0.995 -> I
+
+
+Branch 28:   43..55
+
+
+
+Branch 29:   55..24 (DNAK_CLOPE_4_575) 
+
+	   1 L 0.989 -> T
+
+
+Branch 30:   55..56
+
+
+
+Branch 31:   56..21 (DNAK_LISMO_4_574) 
+
+
+
+Branch 32:   56..57
+
+
+
+Branch 33:   57..58
+
+
+
+Branch 34:   58..19 (DNAK_BACSU_3_573) 
+
+
+
+Branch 35:   58..20 (DNAK_BACST_3_572) 
+
+
+
+Branch 36:   57..59
+
+
+
+Branch 37:   59..15 (DNAK_LACLC_4_574) 
+
+
+
+Branch 38:   59..60
+
+	   1 L 0.998 -> A 1.000
+
+
+Branch 39:   60..18 (DNAK_STRPY_4_574) 
+
+
+
+Branch 40:   60..61
+
+
+
+Branch 41:   61..16 (DNAK_STRMU_4_575) 
+
+
+
+Branch 42:   61..17 (DNAK_STRPN_4_574) 
+
+
+
+Branch 43:   42..62
+
+
+
+Branch 44:   62..13 (DNAK_BORBU_4_599) 
+
+
+
+Branch 45:   62..14 (DNAK_TREPA_4_598) 
+
+
+
+Branch 46:   41..63
+
+
+
+Branch 47:   63..64
+
+	   1 L 0.993 -> M 0.998
+
+
+Branch 48:   64..65
+
+
+
+Branch 49:   65..25 (DNAK_CHLTR_9_602) 
+
+
+
+Branch 50:   65..26 (DNAK_CHLMU_9_602) 
+
+
+
+Branch 51:   64..27 (DNAK_CHLPN_10_603) 
+
+
+
+Branch 52:   63..66
+
+
+
+Branch 53:   66..28 (DNAK_AQUAE_8_606) 
+
+
+
+Branch 54:   66..67
+
+
+
+Branch 55:   67..68
+
+
+
+Branch 56:   68..69
+
+	   1 L 0.745 -> I 1.000
+
+
+Branch 57:   69..36 (DNAK_MYCGE_8_593) 
+
+
+
+Branch 58:   69..37 (DNAK_MYCPN_8_586) 
+
+
+
+Branch 59:   68..35 (DNAK_THETH_4_597) 
+
+	   1 L 0.745 -> A
+
+
+Branch 60:   67..70
+
+
+
+Branch 61:   70..71
+
+
+
+Branch 62:   71..33 (DNAK_THEMA_8_586) 
+
+
+
+Branch 63:   71..34 (DNAK_THEAC_4_581) 
+
+
+
+Branch 64:   70..72
+
+
+
+Branch 65:   72..32 (DNAK_CYACA_4_599) 
+
+	   1 L 0.986 -> I
+
+
+Branch 66:   72..73
+
+
+
+Branch 67:   73..30 (DNAK_GUITH_4_599) 
+
+
+
+Branch 68:   73..74
+
+
+
+Branch 69:   74..29 (DNAK_PORPU_4_597) 
+
+
+
+Branch 70:   74..31 (DNAK_PAVLU_4_601) 
+
+	   1 L 0.990 -> Y
+
+
+Branch 71:   40..75
+
+
+
+Branch 72:   75..22 (DNAK_MYCTU_3_582) 
+
+
+
+Branch 73:   75..23 (DNAK_MYCLE_3_583) 
+
+
+
+Branch 74:   39..38 (HSP71_HUMAN) 
+
+
+
+
+
+List of extant and reconstructed sequences
+
+    75      1
+
+DNAK_ECOLI_3_603   L
+DNAK_SALTY_3_603   L
+DNAK_HAEIN_3_602   I
+DNAK_BUCAI_4_604   L
+DNAK_BUCBP_4_604   I
+DNAK_VIBCH_4_603   M
+DNAK_COXBU_4_609   M
+DNAK_HELPY_3_599   L
+DNAK_CAMJE_4_600   L
+DNAK_RHIME_4_601   L
+DNAK_CAUCR_4_598   I
+DNAK_RICPR_4_598   L
+DNAK_BORBU_4_599   L
+DNAK_TREPA_4_598   L
+DNAK_LACLC_4_574   L
+DNAK_STRMU_4_575   A
+DNAK_STRPN_4_574   A
+DNAK_STRPY_4_574   A
+DNAK_BACSU_3_573   L
+DNAK_BACST_3_572   L
+DNAK_LISMO_4_574   L
+DNAK_MYCTU_3_582   L
+DNAK_MYCLE_3_583   L
+DNAK_CLOPE_4_575   T
+DNAK_CHLTR_9_602   M
+DNAK_CHLMU_9_602   M
+DNAK_CHLPN_10_603   M
+DNAK_AQUAE_8_606   L
+DNAK_PORPU_4_597   L
+DNAK_GUITH_4_599   L
+DNAK_PAVLU_4_601   Y
+DNAK_CYACA_4_599   I
+DNAK_THEMA_8_586   L
+DNAK_THEAC_4_581   L
+DNAK_THETH_4_597   A
+DNAK_MYCGE_8_593   I
+DNAK_MYCPN_8_586   I
+HSP71_HUMAN       Y
+node #39          Y
+node #40          L
+node #41          L
+node #42          L
+node #43          L
+node #44          L
+node #45          L
+node #46          M
+node #47          M
+node #48          M
+node #49          L
+node #50          L
+node #51          L
+node #52          L
+node #53          L
+node #54          L
+node #55          L
+node #56          L
+node #57          L
+node #58          L
+node #59          L
+node #60          A
+node #61          A
+node #62          L
+node #63          L
+node #64          M
+node #65          M
+node #66          L
+node #67          L
+node #68          L
+node #69          I
+node #70          L
+node #71          L
+node #72          L
+node #73          L
+node #74          L
+node #75          L
+
+
+Overall accuracy of the 37 ancestral sequences:
+  0.68889  0.98143  0.99872  0.99966  0.99929  0.99768  0.96919  0.51998  0.53866  0.54235  0.95522  0.99987  0.95367  0.99661  0.99896  0.99545  0.98917  0.99988  0.99996  0.99996  0.99846  0.99958  0.99998  0.99984  0.99269  0.99787  1.00000  0.99699  0.99387  0.74457  0.99996  0.99814  0.99908  0.98647  0.99728  0.98979  0.99997
+for a site.
+
+  0.68889  0.98143  0.99872  0.99966  0.99929  0.99768  0.96919  0.51998  0.53866  0.54235  0.95522  0.99987  0.95367  0.99661  0.99896  0.99545  0.98917  0.99988  0.99996  0.99996  0.99846  0.99958  0.99998  0.99984  0.99269  0.99787  1.00000  0.99699  0.99387  0.74457  0.99996  0.99814  0.99908  0.98647  0.99728  0.98979  0.99997
+for the sequence.
+
+
+Counts of changes at sites
+
+   1  MI LI LI LT LY LI LA YL LM ML LA LM LI (13)
+
+
+(2) Joint reconstruction of ancestral sequences
+(eqn. 2 in Yang et al. 1995 Genetics 141:1641-1650), using the algorithm of Pupko et al. (2000 Mol Biol Evol 17:890-896),
+modified to generate sub-optimal reconstructions.
+
+Reconstruction (prob.), listed by pattern (use the observed data to find the right site).
+
+Pattern Freq   Data:
+
+   1       1  LLILIMMLLLILLLLAAALLLLLTMMMLLLYILLAIIY: YLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.206) YLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.204) FLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.044) FLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.043) LLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.031) LLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.030) YLLLLLLMMMLLLLLLLLLLLAALLMMLLVILLLLLL (0.027) YLLLLLLLLLLLLLLLLLLLLAALLMMLLVILLLLLL (0.026) HLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.007) HLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.007) FLLLLLLMMMLLLLLLLLLLLAALLMMLLVILLLLLL (0.006) FLLLLLLLLLLLLLLLLLLLLAALLMMLLVILLLLLL (0.006) LLLLLLLMMMLLLLLLLLLLLAALLMMLLVILLLLLL (0.004) LLLLLLLLLLLLLLLLLLLLLAALLMMLLVILLLLLL (0.004) CLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.003) CLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.003) SLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.002) SLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.002) WLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.002) WLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.002) ILLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.001) ILLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.001) VLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.001) VLLLLLLLLLLLLLLLLLLLLAALLMMLLLILLLLLL (0.001) MLLLLLLMMMLLLLLLLLLLLAALLMMLLLILLLLLL (0.001)  (total  0.662)
+
+
+
+List of extant and reconstructed sequences
+
+    75      1
+
+DNAK_ECOLI_3_603   L
+DNAK_SALTY_3_603   L
+DNAK_HAEIN_3_602   I
+DNAK_BUCAI_4_604   L
+DNAK_BUCBP_4_604   I
+DNAK_VIBCH_4_603   M
+DNAK_COXBU_4_609   M
+DNAK_HELPY_3_599   L
+DNAK_CAMJE_4_600   L
+DNAK_RHIME_4_601   L
+DNAK_CAUCR_4_598   I
+DNAK_RICPR_4_598   L
+DNAK_BORBU_4_599   L
+DNAK_TREPA_4_598   L
+DNAK_LACLC_4_574   L
+DNAK_STRMU_4_575   A
+DNAK_STRPN_4_574   A
+DNAK_STRPY_4_574   A
+DNAK_BACSU_3_573   L
+DNAK_BACST_3_572   L
+DNAK_LISMO_4_574   L
+DNAK_MYCTU_3_582   L
+DNAK_MYCLE_3_583   L
+DNAK_CLOPE_4_575   T
+DNAK_CHLTR_9_602   M
+DNAK_CHLMU_9_602   M
+DNAK_CHLPN_10_603   M
+DNAK_AQUAE_8_606   L
+DNAK_PORPU_4_597   L
+DNAK_GUITH_4_599   L
+DNAK_PAVLU_4_601   Y
+DNAK_CYACA_4_599   I
+DNAK_THEMA_8_586   L
+DNAK_THEAC_4_581   L
+DNAK_THETH_4_597   A
+DNAK_MYCGE_8_593   I
+DNAK_MYCPN_8_586   I
+HSP71_HUMAN       Y
+node #39          Y
+node #40          L
+node #41          L
+node #42          L
+node #43          L
+node #44          L
+node #45          L
+node #46          M
+node #47          M
+node #48          M
+node #49          L
+node #50          L
+node #51          L
+node #52          L
+node #53          L
+node #54          L
+node #55          L
+node #56          L
+node #57          L
+node #58          L
+node #59          L
+node #60          A
+node #61          A
+node #62          L
+node #63          L
+node #64          M
+node #65          M
+node #66          L
+node #67          L
+node #68          L
+node #69          I
+node #70          L
+node #71          L
+node #72          L
+node #73          L
+node #74          L
+node #75          L
+
+

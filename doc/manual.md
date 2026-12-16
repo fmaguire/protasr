@@ -12,7 +12,7 @@ Miguel Arenas (<marenas@uvigo.es>) and Ugo Bastolla (<ubastolla@cbm.csic.es>)
 
 - [Credits](#credits)
 - [1. Purpose](#1-purpose)
-- [2. ProtASR versions A and B](#2-protasr-versions-a-and-b)
+- [2. Alignments and the PDB sequence](#2-alignments-and-the-pdb-sequence)
 - [3. Installation and execution](#3-installation-and-execution)
   - [3.1 Software installation](#31-software-installation)
   - [3.2 Run ProtASR](#32-run-protasr)
@@ -58,12 +58,35 @@ The user has to specify an amino acid sequence alignment, the corresponding root
 
 *ProtASR* provides ML estimates and the protein sequence for every ancestral node. Additional parameters related to protein evolution under structural constraints (site-specific fitness, rate of change, entropy, etc.) can also be provided.
 
-## 2. ProtASR versions A and B
+## 2. Alignments and the PDB sequence
 
-Two *ProtASR* versions have been developed to accommodate the analysis of different data.
+The alignment does not have to have the same length as the sequence of the PDB
+file. *Prot_evol* determines which alignment column corresponds to which residue
+of the structure, and records the correspondence in a `.map` file (one line per
+alignment column, `-1` where a column has no residue) in the `RESULTS/Meanfield`
+folder.
 
-- **Version A** (`ProtASR_vsA`) is for ancestral sequence reconstruction (ASR) from an alignment whose length **equals** the length of the PDB sequence. Every site of the alignment evolves with the structural constraints imposed by the corresponding site of the PDB file (e.g., site #4 of the alignment evolves with the constraints of site #4 of the PDB file).
-- **Version B** (`ProtASR_vsB`) is for ASR from an alignment whose length **differs** from the length of the PDB sequence. One sequence of the alignment must be the PDB sequence (gaps are allowed), and it must be identified as described in [section 4.2](#version-b). Only sites with a state (not a gap) in that sequence are modelled with the SCS model. Sites with a gap in that sequence are allowed, but are modelled with an empirical substitution model because they have no structural information in the PDB file.
+- Columns that correspond to a residue of the structure are modelled with the
+  site-specific SCS model generated for that residue.
+- Columns with no corresponding residue are modelled with the empirical matrix
+  named by `*MATRIX`, because the PDB file holds no structural information for
+  them.
+
+When the alignment has exactly the same length as the PDB sequence, every column
+corresponds to one residue and every site is therefore modelled with the SCS
+model.
+
+If one sequence of the alignment **is** the sequence of the PDB file (gaps are
+allowed), you can name it with a `PDBtaxa=` line as described in
+[section 4.2](#42-target-alignment-and-rooted-tree). This is optional. When it is
+given, *ProtASR* checks that the named sequence, with its gaps removed, is
+identical to the sequence read from the PDB file, and stops if it is not; this
+catches a mismatched alignment and structure before the inference starts. The
+reconstruction itself does not depend on it.
+
+Earlier releases shipped two programs for these cases, version A
+(`ProtASR_vsA`, equal lengths) and version B (`ProtASR_vsB`, differing lengths).
+They are now a single program covering both.
 
 ## 3. Installation and execution
 
@@ -198,7 +221,7 @@ Apart from `*SubsModel`, these parameters are relevant for empirical models only
 | Parameter | Example | Description |
 | --- | --- | --- |
 | `*EXCHANGE` | `FLUX` | [Exchangeability model](#exchangeability-models): `MUT`, `EXCH`, `FLUX` or `RATE`. This parameter is very important for SCS models. |
-| `*MATRIX` | `JTT` | Empirical rate matrix, `JTT` or `WAG`. SCS models can use an empirical matrix for sampling (not evaluating) potential mutations, which we found can improve the accuracy of the structural model. Empirical models can be selected with tools such as *ProtTest* [38]. In version B, sites not included in the PDB file evolve under this model. |
+| `*MATRIX` | `JTT` | Empirical rate matrix, `JTT` or `WAG`. SCS models can use an empirical matrix for sampling (not evaluating) potential mutations, which we found can improve the accuracy of the structural model. Empirical models can be selected with tools such as *ProtTest* [38]. Sites not included in the PDB file evolve under this model. |
 | `*GET_FREQ` | `2` | Data used for the frequencies. This parameter is fundamental for SCS models. `0`: user-specified DNA frequencies (can be important for the `MUT` model). `1`: DNA frequencies fitted to the protein sequences. `2`: amino acid frequencies estimated from the alignment. Option `2` gave the highest ML estimates and is recommended for ASR. |
 | `*REMUT` | `0` | Improve the mutation parameters after selection: determine the amino acid frequencies twice, the second time fitting the full model that includes selection. `0`: no, `1`: yes. |
 
@@ -227,7 +250,7 @@ The name of the file with the alignment of protein sequences and the rooted tree
 
 The alignment must be in Nexus format, with a rooted tree included at the end of the file. A variety of examples are provided in the `examples` folder. Taxon names must be separated from the corresponding sequence by one or more spaces.
 
-#### Version A
+#### Without `PDBtaxa=`
 
 ```text
 #NEXUS
@@ -266,9 +289,11 @@ We recommend the following strategy:
 3. Remove the sites that are not included in the PDB sequence. To preserve homology, keep any gaps that the PDB sequence induces in the other sequences.
 4. If desired, remove the PDB sequence from the alignment. If you keep it, it must also be included in the input phylogenetic tree.
 
-#### Version B
+#### With `PDBtaxa=`
 
-Version B requires a line that names the taxon holding the sequence of the PDB file. This taxon must exist in the alignment:
+To have *ProtASR* cross-check the alignment against the PDB file, add a line
+naming the taxon that holds the sequence of the PDB file. This taxon must exist
+in the alignment:
 
 ```text
 PDBtaxa=Taxa_PDBsequence
@@ -390,7 +415,7 @@ Errors caused by incorrect settings are usually shown on the screen, and the pro
 
 **Input Nexus alignment**
 
-- Check that the PDB sequence has the same length as the alignment (version A). *Prot_evol* and *ProtASR* print the PDB sequence on the screen at the beginning of a run. See [section 4.2](#42-target-alignment-and-rooted-tree).
+- Check that the alignment and the PDB file describe the same protein. *Prot_evol* and *ProtASR* print the PDB sequence on the screen at the beginning of a run. See [section 4.2](#42-target-alignment-and-rooted-tree).
 - Check that taxon names are separated from the corresponding sequence by one or more spaces.
 - Check that every taxon in the alignment is also in the tree.
 - Check that the tree is rooted.

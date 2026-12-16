@@ -1,15 +1,15 @@
 # Annotated example run
 
-This walkthrough shows what *ProtASR* prints to the screen when running the `Cytochrome_P450` example (version A). It accompanies the [manual](manual.md).
+This walkthrough shows what *ProtASR* prints to the screen when running the `Cytochrome_P450` example. It accompanies the [manual](manual.md).
 
 > **Note:** this transcript predates the current source code, so the exact text, some parameters (such as `TMAX` and `LAMBDA`) and the *Prot_evol* output filenames differ from what you will see. The overall sequence of steps is the same. Long sections are elided with `… Text …`.
 
 ## 1. Set up the working directory
 
-Copy everything in `src/` into `Cytochrome_P450_Input/`, which becomes the working directory:
+Copy everything in `src/` into `Cytochrome_P450_input/`, which becomes the working directory:
 
 ```text
-Cytochrome_P450_Input Miguel$ ls
+Cytochrome_P450_input Miguel$ ls
 1Z10.pdb        Makefile        ProtASR_main.pl Scripts CytochromeP450_Aln_Tree.nex     PAML_src        Prot_evol_src           Settings.txt
 ```
 
@@ -18,7 +18,7 @@ Cytochrome_P450_Input Miguel$ ls
 This compiles *Prot_evol* and *PAML*, then copies the executables into the working directory.
 
 ```text
-Cytochrome_P450_Input Miguel$ make all
+Cytochrome_P450_input Miguel$ make all
 
 Compiling Prot_evol ..
 /Applications/Xcode.app/Contents/Developer/usr/bin/make -C Prot_evol_src clean
@@ -63,7 +63,7 @@ clang: warning: -O4 is equivalent to -O3
 
 Done!
 
-Cytochrome_P450_Input Miguel$ ls
+Cytochrome_P450_input Miguel$ ls
 1Z10.pdb        Makefile        ProtASR_main.pl Prot_evol_src           Settings.txt
 CytochromeP450_Aln_Tree.nex     PAML_src        Prot_evol       Scripts codeml
 ```
@@ -77,7 +77,7 @@ Alternatively, prebuilt executables for Debian Linux and Mac OS X 10.10.5 (Yosem
 Before running *ProtASR*, check that **all the required files and folders are present**, including the Settings file, the PDB file and the alignment with its tree.
 
 ```text
- Cytochrome_P450_Input Miguel$ ls
+ Cytochrome_P450_input Miguel$ ls
 1Z10.pdb        Makefile        ProtASR_main.pl Prot_evol_src           Settings.txt
 CytochromeP450_Aln_Tree.nex     PAML_src        Prot_evol       Scripts codeml
 ```
@@ -85,7 +85,7 @@ CytochromeP450_Aln_Tree.nex     PAML_src        Prot_evol       Scripts codeml
 ## 4. Run ProtASR
 
 ```text
-Cytochrome_P450_Input Miguel$ perl ProtASR_main.pl Settings.txt
+Cytochrome_P450_input Miguel$ perl ProtASR_main.pl Settings.txt
 
 ****************************************************************************************************************
 - ProtASR.pl 2.5 -
@@ -189,13 +189,13 @@ This should be fast.
 
 >>> Creating a fasta alignment from the nexus alignment ...
 
-- NexusToFasta_MA.pl -> Directory detected: /Users/Miguel/Desktop/Cytochrome_P450_Input
+- NexusToFasta_MA.pl -> Directory detected: /Users/Miguel/Desktop/Cytochrome_P450_input
 > Input file uploaded: CytochromeP450_Aln_Tree.nex
 > Reading input file "CytochromeP450_Aln_Tree.nex" ...
 
 >>> Extracting tree from the nexus alignment ...
 
-- NexusToTree_MA.pl -> Directory detected: /Users/Miguel/Desktop/Cytochrome_P450_Input
+- NexusToTree_MA.pl -> Directory detected: /Users/Miguel/Desktop/Cytochrome_P450_input
 > Input file uploaded: CytochromeP450_Aln_Tree.nex
 > Reading input file "CytochromeP450_Aln_Tree.nex" ...
 
@@ -465,7 +465,7 @@ Site-specific (local) alignments are then generated:
 >>> Generating local alignment files ...
 
 - NexusToNexus_localAln.pl -
-> Directory detected: /Users/Miguel/Desktop/Cytochrome_P450_Output
+> Directory detected: /Users/Miguel/Desktop/Cytochrome_P450_output
 > Input file uploaded: CytochromeP450_Aln_Tree.nex
 > Reading input file "CytochromeP450_Aln_Tree.nex" ...
 

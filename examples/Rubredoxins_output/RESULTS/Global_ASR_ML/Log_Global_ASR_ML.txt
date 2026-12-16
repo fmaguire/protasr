@@ -1,0 +1,158 @@
+
+ 15         verbose | verbose                2.00
+  7         runmode | runmode                0.00
+  4         seqtype | seqtype                2.00
+ 19      aaRatefile | aaRatefile             1.00
+ 16           model | model                  2.00
+ 28       fix_alpha | fix_alpha              1.00
+ 29           alpha | alpha                  0.00
+ 30          Malpha | Malpha                 0.00
+ 32         fix_rho | fix_rho                1.00
+ 33             rho | rho                    0.00
+  9           clock | clock                  0.00
+ 11           getSE | getSE                  0.00
+ 36      Small_Diff | Small_Diff             0.00
+  6       cleandata | cleandata              0.00
+  8          method | method                 1.00
+ 12    RateAncestor | RateAncestor           1.00
+ 34           ndata | ndata                  1.00
+ 37     fix_blength | fix_blength            0.00
+AAML in paml version 4.8, March 2014
+
+seq file is not paml/phylip format.  Trying nexus format.
+ns = 43  	ls = 48
+Reading sequences, sequential format..
+Reading seq # 1: RUBRCHL1     Reading seq # 2: RUBRDES2     Reading seq # 3: RUBRDES3     Reading seq # 4: Q46496DE     Reading seq # 5: RUBRBUT5     Reading seq # 6: RUBRHEL6     Reading seq # 7: RUBR2CL5     Reading seq # 8: RUBRPYR6     Reading seq # 9: P96745C8     Reading seq #10: RUBRCLO3     Reading seq #11: RUBRCLO4     Reading seq #12: RUBRTHE8     Reading seq #13: O26259ME     Reading seq #14: RUBRMEG1     Reading seq #15: O28920AR     Reading seq #16: RUBRACI5     Reading seq #17: O05893M3     Reading seq #18: RUBR1ME1     Reading seq #19: RUBR1DE4     Reading seq #20: RUBRMET2     Reading seq #21: P94698D1     Reading seq #22: RUBR2ME7     Reading seq #23: RUBR2PS2     Reading seq #24: O05894MY     Reading seq #25: RUBR2PS8     Reading seq #26: RUBR1PS9     Reading seq #27: RUBRSYN4     Reading seq #28: RUBRTRE1     Reading seq #29: NORVECO1     Reading seq #30: RUBLRHIg     Reading seq #31: RUBLBRAJ     Reading seq #32: HUPJRHOC     Reading seq #33: RUBRAZO6     Reading seq #34: RUBRCUP7     Reading seq #35: P955009P     Reading seq #36: RUBRPEP7     Reading seq #37: O50375ME     Reading seq #38: RUBHMET1     Reading seq #39: O26576M1     Reading seq #40: O29905A1     Reading seq #41: O27972A1     Reading seq #42: O26912M1     Reading seq #43: O29906AR     
+Sequences read..
+Counting site patterns..  0:00
+          45 patterns at       48 /       48 sites (100.0%),  0:00
+Counting frequencies..
+
+     7224 bytes for distance
+    14400 bytes for conP
+        0 bytes for fhK
+  5000000 bytes for space
+
+TREE #  1
+
+This is a rooted tree, without clock.  Check.
+
+   1   15.091135
+   2   13.036442
+   3   12.718863
+   4   12.645329
+   5   12.622200
+   6   12.621469
+   7   12.621428
+   8   12.621418
+   302400 bytes for conP, adjusted
+
+
+Reading matrix from GlobalMatrixProt_Evol.dat
+    0.043748    0.046696    0.083390    0.085582    0.067716    0.129076    0.097028    0.053665    0.109317    0.095922    0.037591    0.021281    0.033294    0.013436    0.022860    0.177385    0.100370    0.093175    0.039684    0.097370    0.050855    0.109902    0.047903    0.075328    0.014963    0.099699    0.072525    0.031981    0.153276    0.007834    0.126657    0.014799    0.174179    0.168936    0.066151    0.094350    0.108036    0.123490    0.053487    0.083178    0.073787    0.065608    0.015953    0.031021    0.151149    0.102263    0.171754    0.000000    0.101506    0.110247    0.088250    0.152201    0.113252    0.056959    0.117746    0.083006    0.033396    0.038866    0.030001    0.046304    0.048915    0.046693    0.093011    0.056456    0.110071    0.078493    0.018688    0.043333    0.065365    0.094524    0.053403    0.131134    0.036426    0.059133    0.099844    0.031337    0.078426    0.092905    0.005295    0.175251    0.021660    0.068747    0.123752    0.077306
+
+ntime & nrate & np:    84     0    84
+
+Bounds (np=84):
+   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004
+  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000
+
+np =    84
+lnL0 = -2794.707075
+
+Round 1b: Blengths (84, e=1e-08)
+	lnL0 =      -2794.707075
+	Cycle  1:   -2573.589253
+	Cycle  2:   -2559.135867
+	Cycle  3:   -2558.489618
+	Cycle  4:   -2558.447210
+	Cycle  5:   -2558.439389
+	Cycle  6:   -2558.437129
+	Cycle  7:   -2558.436177
+	Cycle  8:   -2558.435687
+	Cycle  9:   -2558.435411
+	Cycle 10:   -2558.435248
+	Cycle 11:   -2558.435150
+	Cycle 12:   -2558.435090
+	Cycle 13:   -2558.435053
+	Cycle 14:   -2558.435030
+	Cycle 15:   -2558.435015
+	Cycle 16:   -2558.435006
+	Cycle 17:   -2558.435000
+	Cycle 18:   -2558.434996
+	Cycle 19:   -2558.434993
+	Cycle 20:   -2558.434992
+	Cycle 21:   -2558.434991
+	Cycle 22:   -2558.434990
+	Cycle 23:   -2558.434990
+	Cycle 24:   -2558.434989
+	Cycle 25:   -2558.434989
+	Cycle 26:   -2558.434989
+	Cycle 27:   -2558.434989
+	Cycle 28:   -2558.434989
+	Cycle 29:   -2558.434989
+	Cycle 30:   -2558.434989
+	Cycle 31:   -2558.434989
+	Cycle 32:   -2558.434989
+
+ 0:01
+
+lnL  = -2558.434989
+Out..
+lnL  = -2558.434989
+3 lfun, 0 eigenQcodon, 8188 P(t)
+
+Reconstructed ancestral states go into file rst.
+
+lnL = -2558.434989 from ProbSitePattern.
+Marginal reconstruction.
+	Node  44: lnL = -2558.434989
+	Node  45: lnL = -2558.434989
+	Node  46: lnL = -2558.434989
+	Node  47: lnL = -2558.434989
+	Node  48: lnL = -2558.434989
+	Node  49: lnL = -2558.434989
+	Node  50: lnL = -2558.434989
+	Node  51: lnL = -2558.434989
+	Node  52: lnL = -2558.434989
+	Node  53: lnL = -2558.434989
+	Node  54: lnL = -2558.434989
+	Node  55: lnL = -2558.434989
+	Node  56: lnL = -2558.434989
+	Node  57: lnL = -2558.434989
+	Node  58: lnL = -2558.434989
+	Node  59: lnL = -2558.434989
+	Node  60: lnL = -2558.434989
+	Node  61: lnL = -2558.434989
+	Node  62: lnL = -2558.434989
+	Node  63: lnL = -2558.434989
+	Node  64: lnL = -2558.434989
+	Node  65: lnL = -2558.434989
+	Node  66: lnL = -2558.434989
+	Node  67: lnL = -2558.434989
+	Node  68: lnL = -2558.434989
+	Node  69: lnL = -2558.434989
+	Node  70: lnL = -2558.434989
+	Node  71: lnL = -2558.434989
+	Node  72: lnL = -2558.434989
+	Node  73: lnL = -2558.434989
+	Node  74: lnL = -2558.434989
+	Node  75: lnL = -2558.434989
+	Node  76: lnL = -2558.434989
+	Node  77: lnL = -2558.434989
+	Node  78: lnL = -2558.434989
+	Node  79: lnL = -2558.434989
+	Node  80: lnL = -2558.434989
+	Node  81: lnL = -2558.434989
+	Node  82: lnL = -2558.434989
+	Node  83: lnL = -2558.434989
+	Node  84: lnL = -2558.434989
+	Node  85: lnL = -2558.434989
+
+lnL = -2558.434989 from ProbSitePattern.
+Joint reconstruction.
+
+  1209600 bytes for conP, adjusted
+end of tree file.
+
+Time used:  0:02

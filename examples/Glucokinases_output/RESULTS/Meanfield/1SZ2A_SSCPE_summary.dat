@@ -1,0 +1,27 @@
+# PDB= "1SZ2A" L_seq=332 DG_wt= -105.2 /L= -0.317 hydro= 0.142
+# 332 residues in PDB sequence, 319 structured 13 disordered
+# Loc.interactions: 0.000 T= 0.50 SC=0.065 SU= 0.065 REM= 2 T_freezing= 1.45
+# 5 stable aligned sequences read in file Glucokinases_Aln_Tree.nex.fas Mean DG: -102.7
+# PDB seq in MSA: 1
+# Mapping written in 1SZ2A_Glucokinases_Aln_Tree.nex.map
+# Mean seq. identity between PDB seq and MSA: 0.866
+# 0 columns in MSA, 0 PDB res. do not have associated col.
+# MSA profiles regularized as f_ia=(n(MSA_ia)+REG*f_a)/N  initial REG=0.020
+# Entropy per site of the alignment: 0.170
+# Regularized entropy per site: 0.310
+# Lambda is obtained maximizing log(likelihood)-Reg*Lambda^2
+# Lambda determined by solving for zero derivative
+# Regularization parameter optimized by mazimizing dlik/dREG initial value= 0.02
+# KL(Reg.obs,mod): -likelihood(Reg|model)-Entropy(Reg)
+# KL(mod,Reg.obs): -likelihood(model|Reg)-Entropy(mod)
+# Global a.a. frequencies computed from mutation model optimized from the data
+# Nucleotide frequencies:  A 0.249 T 0.256 G 0.295 C 0.200 trasition-transversion ratio: 1.000 CpG ratio: 2.000Double nucleotide mutations: 0.000
+# Number of free parameters: 4+1
+# Adopted substitution matrix: JTT
+# Model Lambda0 Lambda1 lik(MSA) KL(mod,reg.obs) KL(reg.obs,mod) -score KL(mod,mut) entropy(mod) DG Tf h
+mut	0.0000	0.0000	-2.839	2.529	3.407	5.936	0.000	2.857	47.6	2.39	0.144
+WT	0.3108	0.0000	-2.783	2.475	3.392	5.866	0.030	2.818	-36.8	0.98	0.148
+nat	0.1284	0.0000	-2.811	2.502	3.403	5.905	0.018	2.837	-1484.2	0.00	0.176
+MF	0.9235	0.0000	-2.845	2.541	3.646	6.188	0.235	2.886	-156.6	2.51	0.141
+# Optimal model:
+WT	0.3108	0.0000	-2.783	2.475	3.392	5.866	0.030	2.818	-36.8	0.98	0.148

@@ -1,0 +1,512 @@
+Supplemental results for CODEML (seqf: trpa_MOD2_MAFFT7.nex_108.nex  treef: OptimizedTreeFile.tre)
+
+
+TREE #  1
+
+Ancestral reconstruction by AAML.
+
+((((((((((TRPA_VIBCH: 0.119941, TRPA_VIBPA_8_267: 0.172796): 0.104946, H1AFK5_SHEFR: 0.259380): 0.092732, TRPA_HAEIN_8_268: 0.402542): 0.106265, (TRPA_SALTY_8_267: 0.087980, (TRPA_ECOLI_8_267: 0.050958, TRPA_KLEAE_8_267: 0.093414): 0.037748): 0.136735): 0.163687, ((TRPA_BUCSC_14_267: 0.218501, TRPA_BUCBP_9_268: 0.282236): 0.192088, (TRPA_BUCAP_8_267: 0.205693, TRPA_BUCDN_8_267: 0.235646): 0.089935): 0.176525): 0.192624, (TRPA_HELPY_7_261: 0.050378, TRPA_HELPJ_7_261: 0.003293): 0.442414): 0.299389, (TRPA_METTM_7_262: 0.099946, TRPA_METTH_13_268: 0.085270): 0.325142): 0.412458, (TRPA_CAUCR_10_268: 0.395237, (TRPA_RHOSH_8_261: 0.364925, (TRPA_PSEPU_8_265: 0.102492, (TRPA_PSESY_8_265: 0.106268, TRPA_PSEAE_8_265: 0.123857): 0.080739): 0.173740): 0.085481): 0.194112): 0.114042, (TRPA_THETH_7_267: 0.561399, (TRPA_STRCO_10_268: 0.390536, (TRPA_MYCTU_16_265: 0.065320, TRPA_MYCIT_15_265: 0.092589): 0.432902): 0.164006): 0.226081): 0.507561, TRP_YEAST_9_272: 0.042376);
+
+((((((((((1, 2), 3), 7), (4, (5, 6))), ((8, 9), (10, 11))), (12, 13)), (14, 15)), (21, (20, (17, (18, 19))))), (25, (22, (23, 24)))), 16);
+
+  26..27   27..28   28..29   29..30   30..31   31..32   32..33   33..34   34..35   35..1    35..2    34..3    33..7    32..36   36..4    36..37   37..5    37..6    31..38   38..39   39..8    39..9    38..40   40..10   40..11   30..41   41..12   41..13   29..42   42..14   42..15   28..43   43..21   43..44   44..20   44..45   45..17   45..46   46..18   46..19   27..47   47..25   47..48   48..22   48..49   49..23   49..24   26..16 
+
+tree with node labels for Rod Page's TreeView
+((((((((((1_TRPA_VIBCH, 2_TRPA_VIBPA_8_267) 35 , 3_H1AFK5_SHEFR) 34 , 7_TRPA_HAEIN_8_268) 33 , (4_TRPA_SALTY_8_267, (5_TRPA_ECOLI_8_267, 6_TRPA_KLEAE_8_267) 37 ) 36 ) 32 , ((8_TRPA_BUCSC_14_267, 9_TRPA_BUCBP_9_268) 39 , (10_TRPA_BUCAP_8_267, 11_TRPA_BUCDN_8_267) 40 ) 38 ) 31 , (12_TRPA_HELPY_7_261, 13_TRPA_HELPJ_7_261) 41 ) 30 , (14_TRPA_METTM_7_262, 15_TRPA_METTH_13_268) 42 ) 29 , (21_TRPA_CAUCR_10_268, (20_TRPA_RHOSH_8_261, (17_TRPA_PSEPU_8_265, (18_TRPA_PSESY_8_265, 19_TRPA_PSEAE_8_265) 46 ) 45 ) 44 ) 43 ) 28 , (25_TRPA_THETH_7_267, (22_TRPA_STRCO_10_268, (23_TRPA_MYCTU_16_265, 24_TRPA_MYCIT_15_265) 49 ) 48 ) 47 ) 27 , 16_TRP_YEAST_9_272) 26 ;
+
+Nodes 26 to 49 are ancestral
+
+(1) Marginal reconstruction of ancestral sequences
+(eqn. 4 in Yang et al. 1995 Genetics 141:1641-1650).
+
+Prob distribs at nodes, those with p < 0.001 not listed
+
+Prob distribution at node 26, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.992) K(0.000) M(0.001) F(0.004) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.001) V(0.000) 
+
+Prob distribution at node 27, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.007) I(0.001) L(0.935) K(0.000) M(0.002) F(0.043) P(0.000) S(0.000) T(0.000) W(0.001) Y(0.011) V(0.000) 
+
+Prob distribution at node 28, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.001) E(0.000) G(0.000) H(0.051) I(0.000) L(0.674) K(0.000) M(0.001) F(0.146) P(0.000) S(0.000) T(0.000) W(0.001) Y(0.125) V(0.000) 
+
+Prob distribution at node 29, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.004) I(0.000) L(0.025) K(0.000) M(0.000) F(0.677) P(0.000) S(0.000) T(0.000) W(0.001) Y(0.291) V(0.000) 
+
+Prob distribution at node 30, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.001) K(0.000) M(0.000) F(0.937) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.062) V(0.000) 
+
+Prob distribution at node 31, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.949) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.051) V(0.000) 
+
+Prob distribution at node 32, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.988) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.012) V(0.000) 
+
+Prob distribution at node 33, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.984) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.016) V(0.000) 
+
+Prob distribution at node 34, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.934) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.066) V(0.000) 
+
+Prob distribution at node 35, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.030) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.970) V(0.000) 
+
+Prob distribution at node 36, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(1.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 37, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(1.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 38, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.872) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.128) V(0.000) 
+
+Prob distribution at node 39, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.991) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.009) V(0.000) 
+
+Prob distribution at node 40, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.073) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.926) V(0.000) 
+
+Prob distribution at node 41, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(1.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 42, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.003) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.997) V(0.000) 
+
+Prob distribution at node 43, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.001) E(0.000) G(0.000) H(0.098) I(0.000) L(0.642) K(0.000) M(0.002) F(0.106) P(0.000) S(0.000) T(0.000) W(0.001) Y(0.147) V(0.000) 
+
+Prob distribution at node 44, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.001) N(0.001) D(0.000) C(0.001) Q(0.003) E(0.000) G(0.000) H(0.574) I(0.000) L(0.058) K(0.000) M(0.000) F(0.030) P(0.000) S(0.001) T(0.000) W(0.001) Y(0.331) V(0.000) 
+
+Prob distribution at node 45, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.996) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.003) V(0.000) 
+
+Prob distribution at node 46, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(1.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 47, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.003) I(0.001) L(0.977) K(0.000) M(0.002) F(0.011) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.003) V(0.001) 
+
+Prob distribution at node 48, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.001) D(0.002) C(0.000) Q(0.002) E(0.000) G(0.000) H(0.004) I(0.002) L(0.963) K(0.000) M(0.007) F(0.008) P(0.001) S(0.002) T(0.000) W(0.001) Y(0.003) V(0.004) 
+
+Prob distribution at node 49, by site
+
+   site  Freq   Data
+
+      1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob of best state at each node, listed by site
+
+   site   Freq   Data: 
+
+   1      1   YYFFFFFFFYYFFYYLHHHYLDLLL: L(0.992) L(0.935) L(0.674) F(0.677) F(0.937) F(0.949) F(0.988) F(0.984) F(0.934) Y(0.970) F(1.000) F(1.000) F(0.872) F(0.991) Y(0.926) F(1.000) Y(0.997) L(0.642) H(0.574) H(0.996) H(1.000) L(0.977) L(0.963) L(1.000) 
+
+Summary of changes along branches.
+Check root of tree for directions of change.
+
+Branch 1:   26..27
+
+
+
+Branch 2:   27..28
+
+
+
+Branch 3:   28..29
+
+	   1 L 0.674 -> F 0.677
+
+
+Branch 4:   29..30
+
+
+
+Branch 5:   30..31
+
+
+
+Branch 6:   31..32
+
+
+
+Branch 7:   32..33
+
+
+
+Branch 8:   33..34
+
+
+
+Branch 9:   34..35
+
+	   1 F 0.934 -> Y 0.970
+
+
+Branch 10:   35..1  (TRPA_VIBCH) 
+
+
+
+Branch 11:   35..2  (TRPA_VIBPA_8_267) 
+
+
+
+Branch 12:   34..3  (H1AFK5_SHEFR) 
+
+
+
+Branch 13:   33..7  (TRPA_HAEIN_8_268) 
+
+
+
+Branch 14:   32..36
+
+
+
+Branch 15:   36..4  (TRPA_SALTY_8_267) 
+
+
+
+Branch 16:   36..37
+
+
+
+Branch 17:   37..5  (TRPA_ECOLI_8_267) 
+
+
+
+Branch 18:   37..6  (TRPA_KLEAE_8_267) 
+
+
+
+Branch 19:   31..38
+
+
+
+Branch 20:   38..39
+
+
+
+Branch 21:   39..8  (TRPA_BUCSC_14_267) 
+
+
+
+Branch 22:   39..9  (TRPA_BUCBP_9_268) 
+
+
+
+Branch 23:   38..40
+
+	   1 F 0.872 -> Y 0.926
+
+
+Branch 24:   40..10 (TRPA_BUCAP_8_267) 
+
+
+
+Branch 25:   40..11 (TRPA_BUCDN_8_267) 
+
+
+
+Branch 26:   30..41
+
+
+
+Branch 27:   41..12 (TRPA_HELPY_7_261) 
+
+
+
+Branch 28:   41..13 (TRPA_HELPJ_7_261) 
+
+
+
+Branch 29:   29..42
+
+	   1 F 0.677 -> Y 0.997
+
+
+Branch 30:   42..14 (TRPA_METTM_7_262) 
+
+
+
+Branch 31:   42..15 (TRPA_METTH_13_268) 
+
+
+
+Branch 32:   28..43
+
+
+
+Branch 33:   43..21 (TRPA_CAUCR_10_268) 
+
+
+
+Branch 34:   43..44
+
+	   1 L 0.642 -> H 0.574
+
+
+Branch 35:   44..20 (TRPA_RHOSH_8_261) 
+
+	   1 H 0.574 -> Y
+
+
+Branch 36:   44..45
+
+
+
+Branch 37:   45..17 (TRPA_PSEPU_8_265) 
+
+
+
+Branch 38:   45..46
+
+
+
+Branch 39:   46..18 (TRPA_PSESY_8_265) 
+
+
+
+Branch 40:   46..19 (TRPA_PSEAE_8_265) 
+
+
+
+Branch 41:   27..47
+
+
+
+Branch 42:   47..25 (TRPA_THETH_7_267) 
+
+
+
+Branch 43:   47..48
+
+
+
+Branch 44:   48..22 (TRPA_STRCO_10_268) 
+
+	   1 L 0.963 -> D
+
+
+Branch 45:   48..49
+
+
+
+Branch 46:   49..23 (TRPA_MYCTU_16_265) 
+
+
+
+Branch 47:   49..24 (TRPA_MYCIT_15_265) 
+
+
+
+Branch 48:   26..16 (TRP_YEAST_9_272) 
+
+
+
+
+
+List of extant and reconstructed sequences
+
+    49      1
+
+TRPA_VIBCH        Y
+TRPA_VIBPA_8_267   Y
+H1AFK5_SHEFR      F
+TRPA_SALTY_8_267   F
+TRPA_ECOLI_8_267   F
+TRPA_KLEAE_8_267   F
+TRPA_HAEIN_8_268   F
+TRPA_BUCSC_14_267   F
+TRPA_BUCBP_9_268   F
+TRPA_BUCAP_8_267   Y
+TRPA_BUCDN_8_267   Y
+TRPA_HELPY_7_261   F
+TRPA_HELPJ_7_261   F
+TRPA_METTM_7_262   Y
+TRPA_METTH_13_268   Y
+TRP_YEAST_9_272   L
+TRPA_PSEPU_8_265   H
+TRPA_PSESY_8_265   H
+TRPA_PSEAE_8_265   H
+TRPA_RHOSH_8_261   Y
+TRPA_CAUCR_10_268   L
+TRPA_STRCO_10_268   D
+TRPA_MYCTU_16_265   L
+TRPA_MYCIT_15_265   L
+TRPA_THETH_7_267   L
+node #26          L
+node #27          L
+node #28          L
+node #29          F
+node #30          F
+node #31          F
+node #32          F
+node #33          F
+node #34          F
+node #35          Y
+node #36          F
+node #37          F
+node #38          F
+node #39          F
+node #40          Y
+node #41          F
+node #42          Y
+node #43          L
+node #44          H
+node #45          H
+node #46          H
+node #47          L
+node #48          L
+node #49          L
+
+
+Overall accuracy of the 24 ancestral sequences:
+  0.99246  0.93522  0.67373  0.67686  0.93681  0.94888  0.98845  0.98381  0.93417  0.96979  0.99993  1.00000  0.87184  0.99081  0.92638  0.99999  0.99687  0.64215  0.57381  0.99633  0.99986  0.97688  0.96305  0.99984
+for a site.
+
+  0.99246  0.93522  0.67373  0.67686  0.93681  0.94888  0.98845  0.98381  0.93417  0.96979  0.99993  1.00000  0.87184  0.99081  0.92638  0.99999  0.99687  0.64215  0.57381  0.99633  0.99986  0.97688  0.96305  0.99984
+for the sequence.
+
+
+Counts of changes at sites
+
+   1  HY LD LF FY FY FY LH (7)
+
+
+(2) Joint reconstruction of ancestral sequences
+(eqn. 2 in Yang et al. 1995 Genetics 141:1641-1650), using the algorithm of Pupko et al. (2000 Mol Biol Evol 17:890-896),
+modified to generate sub-optimal reconstructions.
+
+Reconstruction (prob.), listed by pattern (use the observed data to find the right site).
+
+Pattern Freq   Data:
+
+   1       1  YYFFFFFFFYYFFYYLHHHYLDLLL: LLLFFFFFFYFFFFYFYLHHHLLL (0.264) LLLFFFFFFYFFFFYFYLYHHLLL (0.066) LLYYFFFFFYFFFFYFYYYHHLLL (0.050) LLLYFFFFFYFFFFYFYLHHHLLL (0.044) FFFFFFFFFYFFFFYFYFYHHLLL (0.001) FFFFFFFFFYFFFFYFYYYHHLLL (0.000)  (total  0.424)
+
+
+
+List of extant and reconstructed sequences
+
+    49      1
+
+TRPA_VIBCH        Y
+TRPA_VIBPA_8_267   Y
+H1AFK5_SHEFR      F
+TRPA_SALTY_8_267   F
+TRPA_ECOLI_8_267   F
+TRPA_KLEAE_8_267   F
+TRPA_HAEIN_8_268   F
+TRPA_BUCSC_14_267   F
+TRPA_BUCBP_9_268   F
+TRPA_BUCAP_8_267   Y
+TRPA_BUCDN_8_267   Y
+TRPA_HELPY_7_261   F
+TRPA_HELPJ_7_261   F
+TRPA_METTM_7_262   Y
+TRPA_METTH_13_268   Y
+TRP_YEAST_9_272   L
+TRPA_PSEPU_8_265   H
+TRPA_PSESY_8_265   H
+TRPA_PSEAE_8_265   H
+TRPA_RHOSH_8_261   Y
+TRPA_CAUCR_10_268   L
+TRPA_STRCO_10_268   D
+TRPA_MYCTU_16_265   L
+TRPA_MYCIT_15_265   L
+TRPA_THETH_7_267   L
+node #26          L
+node #27          L
+node #28          L
+node #29          F
+node #30          F
+node #31          F
+node #32          F
+node #33          F
+node #34          F
+node #35          Y
+node #36          F
+node #37          F
+node #38          F
+node #39          F
+node #40          Y
+node #41          F
+node #42          Y
+node #43          L
+node #44          H
+node #45          H
+node #46          H
+node #47          L
+node #48          L
+node #49          L
+
+

@@ -1,0 +1,27 @@
+# PDB= "1EY2A" L_seq=471 DG_wt= -86.4 /L= -0.183 hydro= 0.120
+# 471 residues in PDB sequence, 419 structured 52 disordered
+# Loc.interactions: 0.000 T= 0.50 SC=0.065 SU= 0.065 REM= 2 T_freezing= 2.03
+# 5 stable aligned sequences read in file Homogentisate_Aln_Tree.nex.fas Mean DG: -95.22
+# PDB seq in MSA: 1
+# Mapping written in 1EY2A_Homogentisate_Aln_Tree.nex.map
+# Mean seq. identity between PDB seq and MSA: 0.843
+# 0 columns in MSA, 0 PDB res. do not have associated col.
+# MSA profiles regularized as f_ia=(n(MSA_ia)+REG*f_a)/N  initial REG=0.020
+# Entropy per site of the alignment: 0.073
+# Regularized entropy per site: 0.226
+# Lambda is obtained maximizing log(likelihood)-Reg*Lambda^2
+# Lambda determined by solving for zero derivative
+# Regularization parameter optimized by mazimizing dlik/dREG initial value= 0.02
+# KL(Reg.obs,mod): -likelihood(Reg|model)-Entropy(Reg)
+# KL(mod,Reg.obs): -likelihood(model|Reg)-Entropy(mod)
+# Global a.a. frequencies computed from mutation model optimized from the data
+# Nucleotide frequencies:  A 0.285 T 0.259 G 0.238 C 0.218 trasition-transversion ratio: 1.000 CpG ratio: 2.000Double nucleotide mutations: 0.050
+# Number of free parameters: 5+1
+# Adopted substitution matrix: JTT
+# Model Lambda0 Lambda1 lik(MSA) KL(mod,reg.obs) KL(reg.obs,mod) -score KL(mod,mut) entropy(mod) DG Tf h
+mut	0.0000	0.0000	-2.925	2.699	3.480	6.179	0.000	2.928	82.6	2.28	0.130
+WT	0.4780	0.0000	-2.836	2.613	3.463	6.075	0.049	2.874	9.5	3.28	0.126
+nat	0.1220	0.0000	-2.900	2.675	3.481	6.156	0.012	2.925	-1733.6	0.00	0.153
+MF	0.6349	0.0000	-2.896	2.673	3.594	6.267	0.129	2.935	-137.0	2.90	0.138
+# Optimal model:
+WT	0.4780	0.0000	-2.836	2.613	3.463	6.075	0.049	2.874	9.5	3.28	0.126

@@ -1,0 +1,150 @@
+Supplemental results for CODEML (seqf: Glucokinases_Aln_Tree.nex_8.nex  treef: OptimizedTreeFile.tre)
+
+
+TREE #  1
+
+Ancestral reconstruction by AAML.
+
+((GLK_ECO: 0.000000, (I0ABJ0: 0.045839, (C9XXD4: 0.066086, GLK_YER: 0.201968): 0.044862): 0.028302): 0.000000, 1SZ2_A: 0.000000);
+
+((2, (3, (4, 5))), 1);
+
+   6..7     7..2     7..8     8..3     8..9     9..4     9..5     6..1  
+
+tree with node labels for Rod Page's TreeView
+((2_GLK_ECO, (3_I0ABJ0, (4_C9XXD4, 5_GLK_YER) 9 ) 8 ) 7 , 1_1SZ2_A) 6 ;
+
+Nodes 6 to 9 are ancestral
+Unreliable at sites with alignment gaps
+
+(1) Marginal reconstruction of ancestral sequences
+(eqn. 4 in Yang et al. 1995 Genetics 141:1641-1650).
+
+Prob distribs at nodes, those with p < 0.001 not listed
+
+Prob distribution at node 6, by site
+
+   site  Freq   Data
+
+      1      1   H----: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(1.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 7, by site
+
+   site  Freq   Data
+
+      1      1   H----: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(1.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 8, by site
+
+   site  Freq   Data
+
+      1      1   H----: A(0.000) R(0.003) N(0.003) D(0.001) C(0.000) Q(0.005) E(0.000) G(0.000) H(0.978) I(0.000) L(0.001) K(0.001) M(0.000) F(0.000) P(0.001) S(0.001) T(0.001) W(0.000) Y(0.003) V(0.000) 
+
+Prob distribution at node 9, by site
+
+   site  Freq   Data
+
+      1      1   H----: A(0.001) R(0.008) N(0.008) D(0.003) C(0.001) Q(0.011) E(0.001) G(0.001) H(0.945) I(0.000) L(0.002) K(0.002) M(0.000) F(0.001) P(0.003) S(0.003) T(0.001) W(0.000) Y(0.008) V(0.000) 
+
+Prob of best state at each node, listed by site
+
+   site   Freq   Data: 
+
+   1      1   H----: H(1.000) H(1.000) H(0.978) H(0.945) 
+
+Summary of changes along branches.
+Check root of tree for directions of change.
+
+Branch 1:    6..7 
+
+
+
+Branch 2:    7..2  (GLK_ECO) 
+
+	   1 H 1.000 -> -
+
+
+Branch 3:    7..8 
+
+
+
+Branch 4:    8..3  (I0ABJ0) 
+
+	   1 H 0.978 -> -
+
+
+Branch 5:    8..9 
+
+
+
+Branch 6:    9..4  (C9XXD4) 
+
+	   1 H 0.945 -> -
+
+
+Branch 7:    9..5  (GLK_YER) 
+
+	   1 H 0.945 -> -
+
+
+Branch 8:    6..1  (1SZ2_A) 
+
+
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1SZ2_A            H
+GLK_ECO           -
+I0ABJ0            -
+C9XXD4            -
+GLK_YER           -
+node #6           H
+node #7           H
+node #8           H
+node #9           H
+
+
+Overall accuracy of the 4 ancestral sequences:
+  1.00000  1.00000  0.97819  0.94472
+for a site.
+
+  1.00000  1.00000  0.97819  0.94472
+for the sequence.
+
+
+Counts of changes at sites
+
+   1  H- H- H- H- (4)
+
+
+(2) Joint reconstruction of ancestral sequences
+(eqn. 2 in Yang et al. 1995 Genetics 141:1641-1650), using the algorithm of Pupko et al. (2000 Mol Biol Evol 17:890-896),
+modified to generate sub-optimal reconstructions.
+
+Reconstruction (prob.), listed by pattern (use the observed data to find the right site).
+
+Pattern Freq   Data:
+
+   1       1  H----: HHHH (0.945) HHHQ (0.007) HHHY (0.005) HHHR (0.005) AAAA (0.000) AAAT (0.000)  (total  0.962)
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1SZ2_A            H
+GLK_ECO           -
+I0ABJ0            -
+C9XXD4            -
+GLK_YER           -
+node #6           H
+node #7           H
+node #8           H
+node #9           H
+
+

@@ -1,0 +1,27 @@
+# PDB= "1A50A" L_seq=268 DG_wt= -19.3 /L= -0.072 hydro= 0.141
+# 268 residues in PDB sequence, 260 structured 8 disordered
+# Loc.interactions: 0.000 T= 0.50 SC=0.065 SU= 0.065 REM= 2 T_freezing= 4.68
+# 25 stable aligned sequences read in file trpa_MOD2_MAFFT7.nex.fas Mean DG: -62.64
+# PDB seq in MSA: 4
+# Mapping written in 1A50A_trpa_MOD2_MAFFT7.nex.map
+# Mean seq. identity between PDB seq and MSA: 0.453
+# 0 columns in MSA, 0 PDB res. do not have associated col.
+# MSA profiles regularized as f_ia=(n(MSA_ia)+REG*f_a)/N  initial REG=0.020
+# Entropy per site of the alignment: 1.206
+# Regularized entropy per site: 1.300
+# Lambda is obtained maximizing log(likelihood)-Reg*Lambda^2
+# Lambda determined by solving for zero derivative
+# Regularization parameter optimized by mazimizing dlik/dREG initial value= 0.02
+# KL(Reg.obs,mod): -likelihood(Reg|model)-Entropy(Reg)
+# KL(mod,Reg.obs): -likelihood(model|Reg)-Entropy(mod)
+# Global a.a. frequencies computed from mutation model optimized from the data
+# Nucleotide frequencies:  A 0.265 T 0.238 G 0.275 C 0.222 trasition-transversion ratio: 1.000 CpG ratio: 2.000Double nucleotide mutations: 0.050
+# Number of free parameters: 5+1
+# Adopted substitution matrix: JTT
+# Model Lambda0 Lambda1 lik(MSA) KL(mod,reg.obs) KL(reg.obs,mod) -score KL(mod,mut) entropy(mod) DG Tf h
+mut	0.0000	0.0000	-2.799	1.499	2.400	3.899	0.000	2.811	43.1	2.26	0.141
+WT	0.1980	0.0000	-2.779	1.479	2.365	3.844	0.013	2.798	59.8	4.50	0.148
+nat	0.1828	0.0000	-2.776	1.477	2.348	3.825	0.046	2.751	-1425.2	0.00	0.193
+MF	1.5801	0.0000	-2.852	1.560	2.733	4.293	0.418	2.773	-168.8	4.19	0.148
+# Optimal model:
+WT	0.1980	0.0000	-2.779	1.479	2.365	3.844	0.013	2.798	59.8	4.50	0.148

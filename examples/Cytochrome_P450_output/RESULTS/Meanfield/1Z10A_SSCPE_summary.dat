@@ -1,0 +1,27 @@
+# PDB= "1Z10A" L_seq=476 DG_wt= -158.7 /L= -0.333 hydro= 0.132
+# 476 residues in PDB sequence, 465 structured 11 disordered
+# Loc.interactions: 0.000 T= 0.50 SC=0.065 SU= 0.065 REM= 2 T_freezing= 1.26
+# 5 stable aligned sequences read in file CytochromeP450_Aln_Tree.nex.fas Mean DG: -141.1
+# PDB seq in MSA: 1
+# Mapping written in 1Z10A_CytochromeP450_Aln_Tree.nex.map
+# Mean seq. identity between PDB seq and MSA: 0.889
+# 0 columns in MSA, 0 PDB res. do not have associated col.
+# MSA profiles regularized as f_ia=(n(MSA_ia)+REG*f_a)/N  initial REG=0.020
+# Entropy per site of the alignment: 0.118
+# Regularized entropy per site: 0.259
+# Lambda is obtained maximizing log(likelihood)-Reg*Lambda^2
+# Lambda determined by solving for zero derivative
+# Regularization parameter optimized by mazimizing dlik/dREG initial value= 0.02
+# KL(Reg.obs,mod): -likelihood(Reg|model)-Entropy(Reg)
+# KL(mod,Reg.obs): -likelihood(model|Reg)-Entropy(mod)
+# Global a.a. frequencies computed from mutation model optimized from the data
+# Nucleotide frequencies:  A 0.282 T 0.278 G 0.238 C 0.202 trasition-transversion ratio: 1.000 CpG ratio: 2.000Double nucleotide mutations: 0.050
+# Number of free parameters: 5+1
+# Adopted substitution matrix: JTT
+# Model Lambda0 Lambda1 lik(MSA) KL(mod,reg.obs) KL(reg.obs,mod) -score KL(mod,mut) entropy(mod) DG Tf h
+mut	0.0000	0.0000	-2.858	2.599	3.467	6.066	0.000	2.877	49.6	2.51	0.137
+WT	0.2857	0.0000	-2.812	2.554	3.451	6.005	0.026	2.846	-172.6	-nan	0.147
+nat	0.1266	0.0000	-2.833	2.575	3.458	6.033	0.018	2.847	-2530.3	0.00	0.170
+MF	1.1315	0.0000	-2.813	2.560	3.745	6.306	0.276	2.862	-254.1	2.92	0.144
+# Optimal model:
+WT	0.2857	0.0000	-2.812	2.554	3.451	6.005	0.026	2.846	-172.6	-nan	0.147

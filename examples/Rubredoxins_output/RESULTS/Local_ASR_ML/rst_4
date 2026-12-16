@@ -1,0 +1,849 @@
+Supplemental results for CODEML (seqf: Rubredoxins_Aln_Tree.nex_4.nex  treef: OptimizedTreeFile.tre)
+
+
+TREE #  1
+
+Ancestral reconstruction by AAML.
+
+((((O05894MY: 0.239347, (RUBR2PS8: 0.238394, RUBR1PS9: 0.265112): 0.122322): 0.489648, (RUBRACI5: 0.028612, O05893M3: 0.465392): 0.061951): 0.311549, (((((NORVECO1: 0.488650, (RUBLRHIg: 0.077351, (RUBLBRAJ: 0.120296, (HUPJRHOC: 0.160561, (RUBRAZO6: 0.123127, (RUBRCUP7: 0.097701, P955009P: 0.112510): 0.120677): 0.250899): 0.116031): 0.144943): 0.551223): 0.156867, (RUBRMET2: 0.199180, (P94698D1: 0.506919, (RUBRSYN4: 0.333417, O26576M1: 0.899721): 0.188786): 0.106509): 0.185776): 0.000000, (RUBR1ME1: 0.318336, RUBR2ME7: 0.238009): 0.068177): 0.250235, RUBRTHE8: 0.081702): 0.216282, ((RUBRMEG1: 0.247371, O28920AR: 0.124219): 0.194447, ((RUBRPEP7: 0.805635, (O29906AR: 0.798419, ((O50375ME: 0.232508, RUBHMET1: 0.300705): 0.284524, (O29905A1: 0.318197, (O26912M1: 0.687552, O27972A1: 0.046437): 0.235240): 0.560309): 0.230574): 0.604169): 0.000000, (((RUBRCLO3: 0.131453, RUBRCLO4: 0.137140): 0.116523, (RUBR2CL5: 0.182335, (RUBRPYR6: 0.297370, P96745C8: 0.008596): 0.087180): 0.094357): 0.009525, ((RUBRBUT5: 0.180575, RUBRHEL6: 0.129592): 0.036289, (RUBRCHL1: 0.295172, ((RUBRDES2: 0.172082, (RUBRDES3: 0.167340, Q46496DE: 0.104675): 0.041632): 0.049982, (RUBRTRE1: 0.725433, (O26259ME: 0.233884, RUBR1DE4: 0.265994): 0.038797): 0.015909): 0.021634): 0.021605): 0.094223): 0.000000): 0.030199): 0.000000): 0.000000): 0.221269, RUBR2PS2: 0.027043);
+
+((((24, (25, 26)), (16, 17)), (((((29, (30, (31, (32, (33, (34, 35)))))), (20, (21, (27, 39)))), (18, 22)), 12), ((14, 15), ((36, (43, ((37, 38), (40, (42, 41))))), (((10, 11), (7, (8, 9))), ((5, 6), (1, ((2, (3, 4)), (28, (13, 19)))))))))), 23);
+
+  44..45   45..46   46..47   47..24   47..48   48..25   48..26   46..49   49..16   49..17   45..50   50..51   51..52   52..53   53..54   54..29   54..55   55..30   55..56   56..31   56..57   57..32   57..58   58..33   58..59   59..34   59..35   53..60   60..20   60..61   61..21   61..62   62..27   62..39   52..63   63..18   63..22   51..12   50..64   64..65   65..14   65..15   64..66   66..67   67..36   67..68   68..43   68..69   69..70   70..37   70..38   69..71   71..40   71..72   72..42   72..41   66..73   73..74   74..75   75..10   75..11   74..76   76..7    76..77   77..8    77..9    73..78   78..79   79..5    79..6    78..80   80..1    80..81   81..82   82..2    82..83   83..3    83..4    81..84   84..28   84..85   85..13   85..19   44..23 
+
+tree with node labels for Rod Page's TreeView
+((((24_O05894MY, (25_RUBR2PS8, 26_RUBR1PS9) 48 ) 47 , (16_RUBRACI5, 17_O05893M3) 49 ) 46 , (((((29_NORVECO1, (30_RUBLRHIg, (31_RUBLBRAJ, (32_HUPJRHOC, (33_RUBRAZO6, (34_RUBRCUP7, 35_P955009P) 59 ) 58 ) 57 ) 56 ) 55 ) 54 , (20_RUBRMET2, (21_P94698D1, (27_RUBRSYN4, 39_O26576M1) 62 ) 61 ) 60 ) 53 , (18_RUBR1ME1, 22_RUBR2ME7) 63 ) 52 , 12_RUBRTHE8) 51 , ((14_RUBRMEG1, 15_O28920AR) 65 , ((36_RUBRPEP7, (43_O29906AR, ((37_O50375ME, 38_RUBHMET1) 70 , (40_O29905A1, (42_O26912M1, 41_O27972A1) 72 ) 71 ) 69 ) 68 ) 67 , (((10_RUBRCLO3, 11_RUBRCLO4) 75 , (7_RUBR2CL5, (8_RUBRPYR6, 9_P96745C8) 77 ) 76 ) 74 , ((5_RUBRBUT5, 6_RUBRHEL6) 79 , (1_RUBRCHL1, ((2_RUBRDES2, (3_RUBRDES3, 4_Q46496DE) 83 ) 82 , (28_RUBRTRE1, (13_O26259ME, 19_RUBR1DE4) 85 ) 84 ) 81 ) 80 ) 78 ) 73 ) 66 ) 64 ) 50 ) 45 , 23_RUBR2PS2) 44 ;
+
+Nodes 44 to 85 are ancestral
+
+(1) Marginal reconstruction of ancestral sequences
+(eqn. 4 in Yang et al. 1995 Genetics 141:1641-1650).
+
+Prob distribs at nodes, those with p < 0.001 not listed
+
+Prob distribution at node 44, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.017) R(0.006) N(0.007) D(0.001) C(0.000) Q(0.065) E(0.011) G(0.001) H(0.004) I(0.001) L(0.001) K(0.010) M(0.002) F(0.000) P(0.002) S(0.015) T(0.855) W(0.000) Y(0.000) V(0.001) 
+
+Prob distribution at node 45, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.009) R(0.001) N(0.002) D(0.000) C(0.000) Q(0.812) E(0.114) G(0.000) H(0.001) I(0.000) L(0.000) K(0.003) M(0.001) F(0.000) P(0.000) S(0.003) T(0.052) W(0.000) Y(0.000) V(0.002) 
+
+Prob distribution at node 46, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.017) N(0.000) D(0.000) C(0.000) Q(0.963) E(0.006) G(0.000) H(0.003) I(0.000) L(0.000) K(0.009) M(0.000) F(0.000) P(0.000) S(0.000) T(0.001) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 47, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.263) N(0.001) D(0.000) C(0.000) Q(0.579) E(0.001) G(0.000) H(0.009) I(0.000) L(0.000) K(0.146) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 48, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.155) N(0.001) D(0.000) C(0.000) Q(0.607) E(0.002) G(0.000) H(0.005) I(0.000) L(0.000) K(0.230) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 49, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.013) N(0.000) D(0.000) C(0.000) Q(0.981) E(0.001) G(0.000) H(0.001) I(0.000) L(0.000) K(0.004) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 50, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.009) R(0.001) N(0.002) D(0.000) C(0.000) Q(0.812) E(0.114) G(0.000) H(0.001) I(0.000) L(0.000) K(0.003) M(0.001) F(0.000) P(0.000) S(0.003) T(0.052) W(0.000) Y(0.000) V(0.002) 
+
+Prob distribution at node 51, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.991) E(0.005) G(0.000) H(0.001) I(0.000) L(0.000) K(0.002) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 52, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.002) N(0.000) D(0.000) C(0.000) Q(0.958) E(0.004) G(0.000) H(0.000) I(0.000) L(0.000) K(0.036) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 53, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.002) N(0.000) D(0.000) C(0.000) Q(0.958) E(0.004) G(0.000) H(0.000) I(0.000) L(0.000) K(0.036) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 54, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.003) N(0.000) D(0.000) C(0.000) Q(0.921) E(0.048) G(0.000) H(0.003) I(0.000) L(0.000) K(0.024) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 55, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.004) E(0.995) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 56, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(1.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 57, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(1.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 58, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(1.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 59, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(1.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 60, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.109) N(0.001) D(0.000) C(0.000) Q(0.382) E(0.012) G(0.000) H(0.002) I(0.000) L(0.000) K(0.493) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 61, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.194) N(0.001) D(0.000) C(0.000) Q(0.331) E(0.023) G(0.000) H(0.004) I(0.000) L(0.000) K(0.444) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 62, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.002) R(0.178) N(0.004) D(0.002) C(0.000) Q(0.275) E(0.134) G(0.002) H(0.006) I(0.000) L(0.000) K(0.395) M(0.000) F(0.000) P(0.000) S(0.001) T(0.001) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 63, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.004) N(0.000) D(0.000) C(0.000) Q(0.948) E(0.003) G(0.000) H(0.001) I(0.000) L(0.000) K(0.044) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 64, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.009) R(0.001) N(0.002) D(0.000) C(0.000) Q(0.812) E(0.114) G(0.000) H(0.001) I(0.000) L(0.000) K(0.003) M(0.001) F(0.000) P(0.000) S(0.003) T(0.052) W(0.000) Y(0.000) V(0.002) 
+
+Prob distribution at node 65, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.001) C(0.000) Q(0.028) E(0.970) G(0.000) H(0.000) I(0.000) L(0.000) K(0.001) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 66, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.012) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.019) E(0.011) G(0.000) H(0.000) I(0.060) L(0.001) K(0.000) M(0.013) F(0.000) P(0.000) S(0.002) T(0.080) W(0.000) Y(0.000) V(0.802) 
+
+Prob distribution at node 67, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.012) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.019) E(0.011) G(0.000) H(0.000) I(0.060) L(0.001) K(0.000) M(0.013) F(0.000) P(0.000) S(0.002) T(0.080) W(0.000) Y(0.000) V(0.802) 
+
+Prob distribution at node 68, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.040) R(0.013) N(0.002) D(0.000) C(0.000) Q(0.007) E(0.004) G(0.003) H(0.001) I(0.132) L(0.017) K(0.006) M(0.020) F(0.000) P(0.001) S(0.007) T(0.037) W(0.000) Y(0.000) V(0.709) 
+
+Prob distribution at node 69, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.011) R(0.001) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.141) L(0.006) K(0.000) M(0.009) F(0.000) P(0.000) S(0.001) T(0.009) W(0.000) Y(0.000) V(0.820) 
+
+Prob distribution at node 70, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.002) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.220) L(0.002) K(0.000) M(0.005) F(0.000) P(0.000) S(0.000) T(0.002) W(0.000) Y(0.000) V(0.768) 
+
+Prob distribution at node 71, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.001) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.016) L(0.001) K(0.000) M(0.001) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.980) 
+
+Prob distribution at node 72, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.002) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.997) 
+
+Prob distribution at node 73, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.012) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.019) E(0.011) G(0.000) H(0.000) I(0.060) L(0.001) K(0.000) M(0.013) F(0.000) P(0.000) S(0.002) T(0.080) W(0.000) Y(0.000) V(0.802) 
+
+Prob distribution at node 74, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.010) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.007) E(0.004) G(0.000) H(0.000) I(0.090) L(0.001) K(0.000) M(0.013) F(0.000) P(0.000) S(0.002) T(0.087) W(0.000) Y(0.000) V(0.785) 
+
+Prob distribution at node 75, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.015) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.001) E(0.001) G(0.000) H(0.000) I(0.063) L(0.000) K(0.000) M(0.011) F(0.000) P(0.000) S(0.002) T(0.121) W(0.000) Y(0.000) V(0.785) 
+
+Prob distribution at node 76, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.906) L(0.000) K(0.000) M(0.003) F(0.000) P(0.000) S(0.000) T(0.005) W(0.000) Y(0.000) V(0.087) 
+
+Prob distribution at node 77, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.967) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.032) 
+
+Prob distribution at node 78, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.003) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.001) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.002) W(0.000) Y(0.000) V(0.993) 
+
+Prob distribution at node 79, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.006) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.004) H(0.000) I(0.001) L(0.000) K(0.000) M(0.001) F(0.000) P(0.000) S(0.001) T(0.001) W(0.000) Y(0.000) V(0.986) 
+
+Prob distribution at node 80, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.999) 
+
+Prob distribution at node 81, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(1.000) 
+
+Prob distribution at node 82, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(1.000) 
+
+Prob distribution at node 83, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(1.000) 
+
+Prob distribution at node 84, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.001) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.999) 
+
+Prob distribution at node 85, by site
+
+   site  Freq   Data
+
+      1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.001) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.999) 
+
+Prob of best state at each node, listed by site
+
+   site   Freq   Data: 
+
+   1      1   VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: T(0.855) Q(0.812) Q(0.963) Q(0.579) Q(0.607) Q(0.981) Q(0.812) Q(0.991) Q(0.958) Q(0.958) Q(0.921) E(0.995) E(1.000) E(1.000) E(1.000) E(1.000) K(0.493) K(0.444) K(0.395) Q(0.948) Q(0.812) E(0.970) V(0.802) V(0.802) V(0.709) V(0.820) V(0.768) V(0.980) V(0.997) V(0.802) V(0.785) V(0.785) I(0.906) I(0.967) V(0.993) V(0.986) V(0.999) V(1.000) V(1.000) V(1.000) V(0.999) V(0.999) 
+
+Summary of changes along branches.
+Check root of tree for directions of change.
+
+Branch 1:   44..45
+
+	   1 T 0.855 -> Q 0.812
+
+
+Branch 2:   45..46
+
+
+
+Branch 3:   46..47
+
+
+
+Branch 4:   47..24 (O05894MY) 
+
+	   1 Q 0.579 -> R
+
+
+Branch 5:   47..48
+
+
+
+Branch 6:   48..25 (RUBR2PS8) 
+
+	   1 Q 0.607 -> K
+
+
+Branch 7:   48..26 (RUBR1PS9) 
+
+
+
+Branch 8:   46..49
+
+
+
+Branch 9:   49..16 (RUBRACI5) 
+
+
+
+Branch 10:   49..17 (O05893M3) 
+
+	   1 Q 0.981 -> R
+
+
+Branch 11:   45..50
+
+
+
+Branch 12:   50..51
+
+
+
+Branch 13:   51..52
+
+
+
+Branch 14:   52..53
+
+
+
+Branch 15:   53..54
+
+
+
+Branch 16:   54..29 (NORVECO1) 
+
+
+
+Branch 17:   54..55
+
+	   1 Q 0.921 -> E 0.995
+
+
+Branch 18:   55..30 (RUBLRHIg) 
+
+
+
+Branch 19:   55..56
+
+
+
+Branch 20:   56..31 (RUBLBRAJ) 
+
+
+
+Branch 21:   56..57
+
+
+
+Branch 22:   57..32 (HUPJRHOC) 
+
+
+
+Branch 23:   57..58
+
+
+
+Branch 24:   58..33 (RUBRAZO6) 
+
+
+
+Branch 25:   58..59
+
+
+
+Branch 26:   59..34 (RUBRCUP7) 
+
+
+
+Branch 27:   59..35 (P955009P) 
+
+
+
+Branch 28:   53..60
+
+	   1 Q 0.958 -> K 0.493
+
+
+Branch 29:   60..20 (RUBRMET2) 
+
+
+
+Branch 30:   60..61
+
+
+
+Branch 31:   61..21 (P94698D1) 
+
+	   1 K 0.444 -> R
+
+
+Branch 32:   61..62
+
+
+
+Branch 33:   62..27 (RUBRSYN4) 
+
+	   1 K 0.395 -> E
+
+
+Branch 34:   62..39 (O26576M1) 
+
+	   1 K 0.395 -> R
+
+
+Branch 35:   52..63
+
+
+
+Branch 36:   63..18 (RUBR1ME1) 
+
+	   1 Q 0.948 -> K
+
+
+Branch 37:   63..22 (RUBR2ME7) 
+
+
+
+Branch 38:   51..12 (RUBRTHE8) 
+
+
+
+Branch 39:   50..64
+
+
+
+Branch 40:   64..65
+
+	   1 Q 0.812 -> E 0.970
+
+
+Branch 41:   65..14 (RUBRMEG1) 
+
+
+
+Branch 42:   65..15 (O28920AR) 
+
+
+
+Branch 43:   64..66
+
+	   1 Q 0.812 -> V 0.802
+
+
+Branch 44:   66..67
+
+
+
+Branch 45:   67..36 (RUBRPEP7) 
+
+	   1 V 0.802 -> E
+
+
+Branch 46:   67..68
+
+
+
+Branch 47:   68..43 (O29906AR) 
+
+	   1 V 0.709 -> R
+
+
+Branch 48:   68..69
+
+
+
+Branch 49:   69..70
+
+
+
+Branch 50:   70..37 (O50375ME) 
+
+
+
+Branch 51:   70..38 (RUBHMET1) 
+
+	   1 V 0.768 -> I
+
+
+Branch 52:   69..71
+
+
+
+Branch 53:   71..40 (O29905A1) 
+
+
+
+Branch 54:   71..72
+
+
+
+Branch 55:   72..42 (O26912M1) 
+
+
+
+Branch 56:   72..41 (O27972A1) 
+
+
+
+Branch 57:   66..73
+
+
+
+Branch 58:   73..74
+
+
+
+Branch 59:   74..75
+
+
+
+Branch 60:   75..10 (RUBRCLO3) 
+
+
+
+Branch 61:   75..11 (RUBRCLO4) 
+
+	   1 V 0.785 -> T
+
+
+Branch 62:   74..76
+
+	   1 V 0.785 -> I 0.906
+
+
+Branch 63:   76..7  (RUBR2CL5) 
+
+
+
+Branch 64:   76..77
+
+
+
+Branch 65:   77..8  (RUBRPYR6) 
+
+	   1 I 0.967 -> V
+
+
+Branch 66:   77..9  (P96745C8) 
+
+
+
+Branch 67:   73..78
+
+
+
+Branch 68:   78..79
+
+
+
+Branch 69:   79..5  (RUBRBUT5) 
+
+
+
+Branch 70:   79..6  (RUBRHEL6) 
+
+	   1 V 0.986 -> G
+
+
+Branch 71:   78..80
+
+
+
+Branch 72:   80..1  (RUBRCHL1) 
+
+
+
+Branch 73:   80..81
+
+
+
+Branch 74:   81..82
+
+
+
+Branch 75:   82..2  (RUBRDES2) 
+
+
+
+Branch 76:   82..83
+
+
+
+Branch 77:   83..3  (RUBRDES3) 
+
+
+
+Branch 78:   83..4  (Q46496DE) 
+
+
+
+Branch 79:   81..84
+
+
+
+Branch 80:   84..28 (RUBRTRE1) 
+
+	   1 V 0.999 -> M
+
+
+Branch 81:   84..85
+
+
+
+Branch 82:   85..13 (O26259ME) 
+
+
+
+Branch 83:   85..19 (RUBR1DE4) 
+
+
+
+Branch 84:   44..23 (RUBR2PS2) 
+
+
+
+
+
+List of extant and reconstructed sequences
+
+    85      1
+
+RUBRCHL1          V
+RUBRDES2          V
+RUBRDES3          V
+Q46496DE          V
+RUBRBUT5          V
+RUBRHEL6          G
+RUBR2CL5          I
+RUBRPYR6          V
+P96745C8          I
+RUBRCLO3          V
+RUBRCLO4          T
+RUBRTHE8          Q
+O26259ME          V
+RUBRMEG1          E
+O28920AR          E
+RUBRACI5          Q
+O05893M3          R
+RUBR1ME1          K
+RUBR1DE4          V
+RUBRMET2          K
+P94698D1          R
+RUBR2ME7          Q
+RUBR2PS2          T
+O05894MY          R
+RUBR2PS8          K
+RUBR1PS9          Q
+RUBRSYN4          E
+RUBRTRE1          M
+NORVECO1          Q
+RUBLRHIg          E
+RUBLBRAJ          E
+HUPJRHOC          E
+RUBRAZO6          E
+RUBRCUP7          E
+P955009P          E
+RUBRPEP7          E
+O50375ME          V
+RUBHMET1          I
+O26576M1          R
+O29905A1          V
+O27972A1          V
+O26912M1          V
+O29906AR          R
+node #44          T
+node #45          Q
+node #46          Q
+node #47          Q
+node #48          Q
+node #49          Q
+node #50          Q
+node #51          Q
+node #52          Q
+node #53          Q
+node #54          Q
+node #55          E
+node #56          E
+node #57          E
+node #58          E
+node #59          E
+node #60          K
+node #61          K
+node #62          K
+node #63          Q
+node #64          Q
+node #65          E
+node #66          V
+node #67          V
+node #68          V
+node #69          V
+node #70          V
+node #71          V
+node #72          V
+node #73          V
+node #74          V
+node #75          V
+node #76          I
+node #77          I
+node #78          V
+node #79          V
+node #80          V
+node #81          V
+node #82          V
+node #83          V
+node #84          V
+node #85          V
+
+
+Overall accuracy of the 42 ancestral sequences:
+  0.85535  0.81162  0.96274  0.57900  0.60708  0.98099  0.81162  0.99065  0.95832  0.95832  0.92118  0.99541  0.99974  0.99966  0.99974  0.99991  0.49344  0.44403  0.39463  0.94821  0.81162  0.96967  0.80184  0.80184  0.70912  0.82039  0.76846  0.98030  0.99732  0.80184  0.78529  0.78519  0.90562  0.96739  0.99271  0.98635  0.99928  0.99989  0.99990  0.99983  0.99917  0.99915
+for a site.
+
+  0.85535  0.81162  0.96274  0.57900  0.60708  0.98099  0.81162  0.99065  0.95832  0.95832  0.92118  0.99541  0.99974  0.99966  0.99974  0.99991  0.49344  0.44403  0.39463  0.94821  0.81162  0.96967  0.80184  0.80184  0.70912  0.82039  0.76846  0.98030  0.99732  0.80184  0.78529  0.78519  0.90562  0.96739  0.99271  0.98635  0.99928  0.99989  0.99990  0.99983  0.99917  0.99915
+for the sequence.
+
+
+Counts of changes at sites
+
+   1  VG IV VT QR QK KR QR QK KE VM VE VI KR VR TQ QE QK QE QV VI (20)
+
+
+(2) Joint reconstruction of ancestral sequences
+(eqn. 2 in Yang et al. 1995 Genetics 141:1641-1650), using the algorithm of Pupko et al. (2000 Mol Biol Evol 17:890-896),
+modified to generate sub-optimal reconstructions.
+
+Reconstruction (prob.), listed by pattern (use the observed data to find the right site).
+
+Pattern Freq   Data:
+
+   1       1  VVVVVGIVIVTQVEEQRKVKRQTRKQEMQEEEEEEEVIRVVVR: TQQQQQQQQQQEEEEEKKKQQEVVVVVVVVVVIIVVVVVVVV (0.054) TQQQQQQQQQQEEEEEQQQQQEVVVVVVVVVVIIVVVVVVVV (0.041) TQQRRQQQQQQEEEEEKKKQQEVVVVVVVVVVIIVVVVVVVV (0.013) TQQQQQQQQQQEEEEERRRQQEVVVVVVVVVVIIVVVVVVVV (0.013) QQQQQQQQQQQEEEEEKKKQQEVVVVVVVVVVIIVVVVVVVV (0.005) QQQQQQQQQQQEEEEEQQQQQEVVVVVVVVVVIIVVVVVVVV (0.004) QQQRRQQQQQQEEEEEKKKQQEVVVVVVVVVVIIVVVVVVVV (0.001) QQQQQQQQQQQEEEEERRRQQEVVVVVVVVVVIIVVVVVVVV (0.001) SQQQQQQQQQQEEEEEKKKQQEVVVVVVVVVVIIVVVVVVVV (0.001)  (total  0.133)
+
+
+
+List of extant and reconstructed sequences
+
+    85      1
+
+RUBRCHL1          V
+RUBRDES2          V
+RUBRDES3          V
+Q46496DE          V
+RUBRBUT5          V
+RUBRHEL6          G
+RUBR2CL5          I
+RUBRPYR6          V
+P96745C8          I
+RUBRCLO3          V
+RUBRCLO4          T
+RUBRTHE8          Q
+O26259ME          V
+RUBRMEG1          E
+O28920AR          E
+RUBRACI5          Q
+O05893M3          R
+RUBR1ME1          K
+RUBR1DE4          V
+RUBRMET2          K
+P94698D1          R
+RUBR2ME7          Q
+RUBR2PS2          T
+O05894MY          R
+RUBR2PS8          K
+RUBR1PS9          Q
+RUBRSYN4          E
+RUBRTRE1          M
+NORVECO1          Q
+RUBLRHIg          E
+RUBLBRAJ          E
+HUPJRHOC          E
+RUBRAZO6          E
+RUBRCUP7          E
+P955009P          E
+RUBRPEP7          E
+O50375ME          V
+RUBHMET1          I
+O26576M1          R
+O29905A1          V
+O27972A1          V
+O26912M1          V
+O29906AR          R
+node #44          T
+node #45          Q
+node #46          Q
+node #47          Q
+node #48          Q
+node #49          Q
+node #50          Q
+node #51          Q
+node #52          Q
+node #53          Q
+node #54          Q
+node #55          E
+node #56          E
+node #57          E
+node #58          E
+node #59          E
+node #60          K
+node #61          K
+node #62          K
+node #63          Q
+node #64          Q
+node #65          E
+node #66          V
+node #67          V
+node #68          V
+node #69          V
+node #70          V
+node #71          V
+node #72          V
+node #73          V
+node #74          V
+node #75          V
+node #76          I
+node #77          I
+node #78          V
+node #79          V
+node #80          V
+node #81          V
+node #82          V
+node #83          V
+node #84          V
+node #85          V
+
+
