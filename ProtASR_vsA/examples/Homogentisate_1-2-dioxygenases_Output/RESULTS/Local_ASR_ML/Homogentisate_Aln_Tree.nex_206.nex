@@ -1,0 +1,30 @@
+#NEXUS
+
+[
+
+Dataset per site, site 206
+
+]
+
+Begin data;
+Dimensions ntax=5 nchar=1;
+        Format datatype=protein gap=- missing=? matchchar=.;
+        Matrix
+1EY2_A  C
+HGD_HUM  C
+B8YB76_B  C
+HGD_MOU  C
+Q6AYR0  C
+	        ;
+End;
+
+
+BEGIN TREES;
+	TREE part_1 = ((HGD_HUM: 0.002362, (B8YB76_B: 0.031477, (HGD_MOU: 0.016488, Q6AYR0: 0.028929): 0.037003): 0.023875): 0.000000, 1EY2_A: 0.000000);
+
+END;
+
+BEGIN ASSUMPTIONS;
+	CHARSET span_1 = 1-1;
+
+END;

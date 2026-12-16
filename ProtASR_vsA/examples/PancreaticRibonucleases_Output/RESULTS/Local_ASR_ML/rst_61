@@ -1,0 +1,148 @@
+Supplemental results for CODEML (seqf: PancreaticRibonucleases_Aln_Tree.nex_61.nex  treef: OptimizedTreeFile.tre)
+
+
+TREE #  1
+
+Ancestral reconstruction by AAML.
+
+(((RNAS1_1: 0.173527, RNAS1_2: 0.096536): 0.103377, (RNAS1_M: 0.098768, RNS1B_R: 0.219531): 0.124301): 0.096812, 1SRN_A: 0.104487);
+
+(((2, 3), (4, 5)), 1);
+
+   6..7     7..8     8..2     8..3     7..9     9..4     9..5     6..1  
+
+tree with node labels for Rod Page's TreeView
+(((2_RNAS1_1, 3_RNAS1_2) 8 , (4_RNAS1_M, 5_RNS1B_R) 9 ) 7 , 1_1SRN_A) 6 ;
+
+Nodes 6 to 9 are ancestral
+
+(1) Marginal reconstruction of ancestral sequences
+(eqn. 4 in Yang et al. 1995 Genetics 141:1641-1650).
+
+Prob distribs at nodes, those with p < 0.001 not listed
+
+Prob distribution at node 6, by site
+
+   site  Freq   Data
+
+      1      1   KEKEG: A(0.001) R(0.002) N(0.001) D(0.003) C(0.000) Q(0.005) E(0.276) G(0.001) H(0.000) I(0.000) L(0.000) K(0.710) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 7, by site
+
+   site  Freq   Data
+
+      1      1   KEKEG: A(0.000) R(0.001) N(0.000) D(0.001) C(0.000) Q(0.001) E(0.567) G(0.001) H(0.000) I(0.000) L(0.000) K(0.429) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 8, by site
+
+   site  Freq   Data
+
+      1      1   KEKEG: A(0.000) R(0.000) N(0.000) D(0.001) C(0.000) Q(0.001) E(0.563) G(0.000) H(0.000) I(0.000) L(0.000) K(0.435) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 9, by site
+
+   site  Freq   Data
+
+      1      1   KEKEG: A(0.002) R(0.002) N(0.000) D(0.005) C(0.000) Q(0.001) E(0.913) G(0.035) H(0.000) I(0.000) L(0.000) K(0.041) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob of best state at each node, listed by site
+
+   site   Freq   Data: 
+
+   1      1   KEKEG: K(0.710) E(0.567) E(0.563) E(0.913) 
+
+Summary of changes along branches.
+Check root of tree for directions of change.
+
+Branch 1:    6..7 
+
+	   1 K 0.710 -> E 0.567
+
+
+Branch 2:    7..8 
+
+
+
+Branch 3:    8..2  (RNAS1_1) 
+
+
+
+Branch 4:    8..3  (RNAS1_2) 
+
+	   1 E 0.563 -> K
+
+
+Branch 5:    7..9 
+
+
+
+Branch 6:    9..4  (RNAS1_M) 
+
+
+
+Branch 7:    9..5  (RNS1B_R) 
+
+	   1 E 0.913 -> G
+
+
+Branch 8:    6..1  (1SRN_A) 
+
+
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1SRN_A            K
+RNAS1_1           E
+RNAS1_2           K
+RNAS1_M           E
+RNS1B_R           G
+node #6           K
+node #7           E
+node #8           E
+node #9           E
+
+
+Overall accuracy of the 4 ancestral sequences:
+  0.70961  0.56748  0.56316  0.91281
+for a site.
+
+  0.70961  0.56748  0.56316  0.91281
+for the sequence.
+
+
+Counts of changes at sites
+
+   1  EK EG KE (3)
+
+
+(2) Joint reconstruction of ancestral sequences
+(eqn. 2 in Yang et al. 1995 Genetics 141:1641-1650), using the algorithm of Pupko et al. (2000 Mol Biol Evol 17:890-896),
+modified to generate sub-optimal reconstructions.
+
+Reconstruction (prob.), listed by pattern (use the observed data to find the right site).
+
+Pattern Freq   Data:
+
+   1       1  KEKEG: KKKE (0.346) KEEE (0.272) EEEE (0.268) KKKK (0.041) KKKG (0.030) EEKE (0.004) QEEE (0.004) DEEE (0.003) EEEG (0.002) REEE (0.002) EEED (0.001)  (total  0.973)
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1SRN_A            K
+RNAS1_1           E
+RNAS1_2           K
+RNAS1_M           E
+RNS1B_R           G
+node #6           K
+node #7           K
+node #8           K
+node #9           E
+
+

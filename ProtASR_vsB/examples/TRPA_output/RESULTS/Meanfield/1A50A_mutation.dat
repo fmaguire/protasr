@@ -1,0 +1,18 @@
+Mutation parameters (DNA): A T G C tt_ratio kCpG twonuc
+0 mutation parameters, l= -2.9992 AIC= 1607.6   Mut_par:  0.250 0.250 0.250 0.250 1.000 1.000 0.000
+3 mutation parameters, l= -2.8407 AIC= 1528.6   Mut_par:  0.265 0.259 0.259 0.216 1.000 1.000 0.000
+4 mutation parameters, l= -2.7132 AIC= 1462.3   Mut_par:  0.271 0.241 0.265 0.222 2.000 1.000 0.000
+5 mutation parameters, l= -2.7952 AIC= 1508.2   Mut_par:  0.268 0.244 0.268 0.220 2.000 2.000 0.000
+WARNING, AIC increases, freezing the parameter
+5 mutation parameters, l= -2.7061 AIC= 1460.5   Mut_par:  0.265 0.238 0.275 0.222 2.000 1.000 0.050
+Optimal mutation parameters (DNA):
+5 mutation parameters, l= -2.7061 AIC= 1460.5   Mut_par:  0.265 0.238 0.275 0.222 2.000 1.000 0.050
+19 mutation parameters, l= -0.2526 AIC= 173.4   Mut_par:  0.126 0.058 0.034 0.055 0.033 0.098 0.086 0.048 0.055 0.074 0.044 0.048 0.054 0.077 0.018 0.041 0.026 0.010 0.001 0.014
+Likelihood computed from amino acid sequence 
+Obtaining mutation distribution from mutation model, ML fit plus amino acid sequence
+#AA:   	A	E	Q	D	N	L	G	K	S	V	R	T	P	I	M	F	Y	C	W	H
+#Pobs: 	0.126	0.058	0.034	0.055	0.033	0.098	0.086	0.048	0.055	0.074	0.044	0.048	0.054	0.077	0.018	0.041	0.026	0.010	0.001	0.014
+#Pmut: 	0.122	0.057	0.034	0.054	0.033	0.098	0.085	0.048	0.057	0.074	0.047	0.049	0.054	0.076	0.018	0.040	0.026	0.011	0.002	0.015
+#DP:   	0.004	0.001	-0.000	0.001	-0.000	0.000	0.001	0.000	-0.002	0.000	-0.003	-0.001	0.000	0.002	-0.000	0.001	-0.000	-0.001	-0.001	-0.001
+Mut_par: 	0.265	0.238	0.275	0.222	2	1	0.05
+Likelihood= -725.23

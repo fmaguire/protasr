@@ -1,0 +1,147 @@
+Supplemental results for CODEML (seqf: CytochromeP450_Aln_Tree.nex_266.nex  treef: OptimizedTreeFile.tre)
+
+
+TREE #  1
+
+Ancestral reconstruction by AAML.
+
+((CP2A6_H: 0.000000, ((Q8SQ68: 0.038523, CP2A5_M: 0.065875): 0.021237, Q307K8: 0.024558): 0.081536): 0.000000, 1Z10_A: 0.002098);
+
+((2, ((4, 5), 3)), 1);
+
+   6..7     7..2     7..8     8..9     9..4     9..5     8..3     6..1  
+
+tree with node labels for Rod Page's TreeView
+((2_CP2A6_H, ((4_Q8SQ68, 5_CP2A5_M) 9 , 3_Q307K8) 8 ) 7 , 1_1Z10_A) 6 ;
+
+Nodes 6 to 9 are ancestral
+
+(1) Marginal reconstruction of ancestral sequences
+(eqn. 4 in Yang et al. 1995 Genetics 141:1641-1650).
+
+Prob distribs at nodes, those with p < 0.001 not listed
+
+Prob distribution at node 6, by site
+
+   site  Freq   Data
+
+      1      1   LLLWM: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 7, by site
+
+   site  Freq   Data
+
+      1      1   LLLWM: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(1.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.000) T(0.000) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 8, by site
+
+   site  Freq   Data
+
+      1      1   LLLWM: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.994) K(0.000) M(0.003) F(0.000) P(0.000) S(0.000) T(0.000) W(0.003) Y(0.000) V(0.000) 
+
+Prob distribution at node 9, by site
+
+   site  Freq   Data
+
+      1      1   LLLWM: A(0.000) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.000) H(0.000) I(0.000) L(0.749) K(0.000) M(0.116) F(0.000) P(0.000) S(0.000) T(0.000) W(0.134) Y(0.000) V(0.001) 
+
+Prob of best state at each node, listed by site
+
+   site   Freq   Data: 
+
+   1      1   LLLWM: L(1.000) L(1.000) L(0.994) L(0.749) 
+
+Summary of changes along branches.
+Check root of tree for directions of change.
+
+Branch 1:    6..7 
+
+
+
+Branch 2:    7..2  (CP2A6_H) 
+
+
+
+Branch 3:    7..8 
+
+
+
+Branch 4:    8..9 
+
+
+
+Branch 5:    9..4  (Q8SQ68) 
+
+	   1 L 0.749 -> W
+
+
+Branch 6:    9..5  (CP2A5_M) 
+
+	   1 L 0.749 -> M
+
+
+Branch 7:    8..3  (Q307K8) 
+
+
+
+Branch 8:    6..1  (1Z10_A) 
+
+
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1Z10_A            L
+CP2A6_H           L
+Q307K8            L
+Q8SQ68            W
+CP2A5_M           M
+node #6           L
+node #7           L
+node #8           L
+node #9           L
+
+
+Overall accuracy of the 4 ancestral sequences:
+  1.00000  1.00000  0.99425  0.74869
+for a site.
+
+  1.00000  1.00000  0.99425  0.74869
+for the sequence.
+
+
+Counts of changes at sites
+
+   1  LW LM (2)
+
+
+(2) Joint reconstruction of ancestral sequences
+(eqn. 2 in Yang et al. 1995 Genetics 141:1641-1650), using the algorithm of Pupko et al. (2000 Mol Biol Evol 17:890-896),
+modified to generate sub-optimal reconstructions.
+
+Reconstruction (prob.), listed by pattern (use the observed data to find the right site).
+
+Pattern Freq   Data:
+
+   1       1  LLLWM: LLLL (0.749) LLLW (0.131) LLLM (0.113) LLMM (0.003) VLLL (0.000) ILLL (0.000)  (total  0.996)
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1Z10_A            L
+CP2A6_H           L
+Q307K8            L
+Q8SQ68            W
+CP2A5_M           M
+node #6           L
+node #7           L
+node #8           L
+node #9           L
+
+

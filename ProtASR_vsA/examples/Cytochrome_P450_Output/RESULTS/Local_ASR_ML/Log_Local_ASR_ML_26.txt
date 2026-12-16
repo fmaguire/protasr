@@ -1,0 +1,73 @@
+
+ 15         verbose | verbose                2.00
+  7         runmode | runmode                0.00
+  4         seqtype | seqtype                2.00
+ 19      aaRatefile | aaRatefile             1.00
+ 16           model | model                  2.00
+ 28       fix_alpha | fix_alpha              1.00
+ 29           alpha | alpha                  0.00
+ 30          Malpha | Malpha                 0.00
+ 32         fix_rho | fix_rho                1.00
+ 33             rho | rho                    0.00
+  9           clock | clock                  0.00
+ 11           getSE | getSE                  0.00
+ 36      Small_Diff | Small_Diff             0.00
+  6       cleandata | cleandata              0.00
+  8          method | method                 1.00
+ 12    RateAncestor | RateAncestor           1.00
+ 34           ndata | ndata                  1.00
+ 37     fix_blength | fix_blength            2.00
+AAML in paml version 4.8, March 2014
+
+seq file is not paml/phylip format.  Trying nexus format.
+ns = 5  	ls = 1
+Reading sequences, sequential format..
+Reading seq # 1: 1Z10_A     Reading seq # 2: CP2A6_H     Reading seq # 3: Q307K8     Reading seq # 4: Q8SQ68     Reading seq # 5: CP2A5_M     
+Sequences read..
+Counting site patterns..  0:00
+           1 patterns at        1 /        1 sites (100.0%),  0:00
+Counting frequencies..
+
+		Are these a.a. sequences?
+
+       80 bytes for distance
+      320 bytes for conP
+        0 bytes for fhK
+  5000000 bytes for space
+
+TREE #  1
+
+Branch lengths in tree are fixed.
+((2, ((4, 5), 3)), 1);   MP score: 0
+This is a rooted tree, without clock.  Check.
+
+      640 bytes for conP, adjusted
+
+
+Reading matrix from MyModel_26.dat
+
+
+ntime & nrate & np:     0     0     0
+
+np =     0
+lnL0 =    -3.200123
+Out..
+lnL  =    -3.200123
+1 lfun, 0 eigenQcodon, 8 P(t)
+
+Reconstructed ancestral states go into file rst.
+
+lnL =    -3.200123 from ProbSitePattern.
+Marginal reconstruction.
+	Node   6: lnL =    -3.200123
+	Node   7: lnL =    -3.200123
+	Node   8: lnL =    -3.200123
+	Node   9: lnL =    -3.200123
+
+lnL =    -3.200123 from ProbSitePattern.
+Joint reconstruction.
+
+     2560 bytes for conP, adjusted
+end of tree file.
+
+Time used:  0:00

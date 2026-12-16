@@ -1,0 +1,121 @@
+
+ 15         verbose | verbose                2.00
+  7         runmode | runmode                0.00
+  4         seqtype | seqtype                2.00
+ 19      aaRatefile | aaRatefile             1.00
+ 16           model | model                  2.00
+ 28       fix_alpha | fix_alpha              1.00
+ 29           alpha | alpha                  0.00
+ 30          Malpha | Malpha                 0.00
+ 32         fix_rho | fix_rho                1.00
+ 33             rho | rho                    0.00
+  9           clock | clock                  0.00
+ 11           getSE | getSE                  0.00
+ 36      Small_Diff | Small_Diff             0.00
+  6       cleandata | cleandata              0.00
+  8          method | method                 1.00
+ 12    RateAncestor | RateAncestor           1.00
+ 34           ndata | ndata                  1.00
+ 37     fix_blength | fix_blength            0.00
+AAML in paml version 4.8, March 2014
+
+seq file is not paml/phylip format.  Trying nexus format.
+ns = 28  	ls = 375
+Reading sequences, sequential format..
+Reading seq # 1: TRXB_STAAW_4gcm     Reading seq # 2: TRXB_BACSU_7_288     Reading seq # 3: TRXB_LISMO_9_290     Reading seq # 4: Q9RSY7_DEIRA     Reading seq # 5: C4LW95_ENTHI_4a5l     Reading seq # 6: TRXB1_YEAST_3d8x_3itj     Reading seq # 7: TRXB_CHLTR_5_294     Reading seq # 8: TRXB_CHLPN_5_294     Reading seq # 9: TRXB_ECOLI_7_297     Reading seq #10: TRXB_HAEIN_8_297     Reading seq #11: Q9I0M2_PSEAE_8_316     Reading seq #12: Q9JU23_NEIMA_6_316     Reading seq #13: TRXB_BUCAP_8_299     Reading seq #14: TRXB_BUCAI_8_299     Reading seq #15: TRXB_COXBU_8_299     Reading seq #16: Q8YID2_BRUME     Reading seq #17: Q9X5F7_ZYMMO_9_294     Reading seq #18: TRXB_RICPR_6_292     Reading seq #19: TRXB_MYCTU_16_299     Reading seq #20: TRXB_MYCLE_13_296     Reading seq #21: Q9RIS2_STRCO_9_294     Reading seq #22: TRXB_STRCO_5_289     Reading seq #23: TRXB_TREPA_6_286     Reading seq #24: TRXB_MYCPN_17_299     Reading seq #25: TRXB_MYCGE_17_299     Reading seq #26: Q0PBZ1_CAMJE     Reading seq #27: TRXB_HELPY_3_292     Reading seq #28: Q8X236_SULSF     
+Sequences read..
+Counting site patterns..  0:00
+         357 patterns at      375 /      375 sites (100.0%),  0:00
+Counting frequencies..
+
+     3024 bytes for distance
+   114240 bytes for conP
+        0 bytes for fhK
+  5000000 bytes for space
+
+TREE #  1
+(((((((((1, 2), 3), 23), 4), ((26, 27), (28, (24, 25)))), ((19, 20), (21, 22))), (((16, 17), 18), ((13, 14), ((9, 10), (15, (11, 12)))))), (7, 8)), (5, 6));   MP score: -1
+This is a rooted tree, without clock.  Check.
+
+   1    2.371429
+   2    1.910440
+   3    1.820400
+   4    1.805052
+   5    0.243665
+   6    0.238925
+   7    0.238744
+   8    0.238740
+   9    0.238740
+  1542240 bytes for conP, adjusted
+
+
+Reading matrix from GlobalMatrixProt_Evol.dat
+    0.000000    0.033924    0.009688    0.022725    0.014756    0.010105    0.075507    0.012142    0.157875    0.109609    0.113593    0.204768    0.261186    0.009189    0.108772    0.184698    0.140448    0.011599    0.315426    0.133624    0.112362    0.114760    0.046815    0.100211    0.050483    0.054192    0.058245    0.102777    0.089667    0.017359    0.009963    0.009826    0.232242    0.153540    0.170454    0.045074    0.087215    0.094915    0.098808    0.031175    0.024330    0.140015    0.103204    0.005045    0.162443    0.013822    0.117892    0.121122    0.099288    0.088933    0.076604    0.082021    0.167797    0.166497
+
+ntime & nrate & np:    54     0    54
+
+Bounds (np=54):
+   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004   0.000004
+  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000  50.000000
+
+np =    54
+lnL0 = -13349.427086
+
+Round 1b: Blengths (54, e=1e-08)
+	lnL0 =     -13349.427086
+	Cycle  1:  -12674.874287
+	Cycle  2:  -12628.811848
+	Cycle  3:  -12626.385642
+	Cycle  4:  -12626.318544
+	Cycle  5:  -12626.318204
+	Cycle  6:  -12626.318190
+	Cycle  7:  -12626.318190
+	Cycle  8:  -12626.318190
+	Cycle  9:  -12626.318190
+
+ 0:01
+
+lnL  = -12626.318190
+Out..
+lnL  = -12626.318190
+3 lfun, 0 eigenQcodon, 1582 P(t)
+
+Reconstructed ancestral states go into file rst.
+
+lnL = -12626.318190 from ProbSitePattern.
+Marginal reconstruction.
+	Node  29: lnL = -12626.318190
+	Node  30: lnL = -12626.318190
+	Node  31: lnL = -12626.318190
+	Node  32: lnL = -12626.318190
+	Node  33: lnL = -12626.318190
+	Node  34: lnL = -12626.318190
+	Node  35: lnL = -12626.318190
+	Node  36: lnL = -12626.318190
+	Node  37: lnL = -12626.318190
+	Node  38: lnL = -12626.318190
+	Node  39: lnL = -12626.318190
+	Node  40: lnL = -12626.318190
+	Node  41: lnL = -12626.318190
+	Node  42: lnL = -12626.318190
+	Node  43: lnL = -12626.318190
+	Node  44: lnL = -12626.318190
+	Node  45: lnL = -12626.318190
+	Node  46: lnL = -12626.318190
+	Node  47: lnL = -12626.318190
+	Node  48: lnL = -12626.318190
+	Node  49: lnL = -12626.318190
+	Node  50: lnL = -12626.318190
+	Node  51: lnL = -12626.318190
+	Node  52: lnL = -12626.318190
+	Node  53: lnL = -12626.318190
+	Node  54: lnL = -12626.318190
+	Node  55: lnL = -12626.318190
+
+lnL = -12626.318190 from ProbSitePattern.
+Joint reconstruction.
+
+  6168960 bytes for conP, adjusted
+end of tree file.
+
+Time used:  0:13

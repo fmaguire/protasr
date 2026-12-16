@@ -1,0 +1,30 @@
+#NEXUS
+
+[
+
+Dataset per site, site 5
+
+]
+
+Begin data;
+Dimensions ntax=5 nchar=1;
+        Format datatype=protein gap=- missing=? matchchar=.;
+        Matrix
+1SZ2_A  H
+GLK_ECO  -
+I0ABJ0  -
+C9XXD4  -
+GLK_YER  -
+	        ;
+End;
+
+
+BEGIN TREES;
+	TREE part_1 = ((GLK_ECO: 0.000000, (I0ABJ0: 0.043593, (C9XXD4: 0.062588, GLK_YER: 0.190058): 0.042471): 0.026681): 0.000000, 1SZ2_A: 0.000000);
+
+END;
+
+BEGIN ASSUMPTIONS;
+	CHARSET span_1 = 1-1;
+
+END;

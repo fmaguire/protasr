@@ -1,0 +1,147 @@
+Supplemental results for CODEML (seqf: PancreaticRibonucleases_Aln_Tree.nex_17.nex  treef: OptimizedTreeFile.tre)
+
+
+TREE #  1
+
+Ancestral reconstruction by AAML.
+
+(((RNAS1_1: 0.173527, RNAS1_2: 0.096536): 0.103377, (RNAS1_M: 0.098768, RNS1B_R: 0.219531): 0.124301): 0.096812, 1SRN_A: 0.104487);
+
+(((2, 3), (4, 5)), 1);
+
+   6..7     7..8     8..2     8..3     7..9     9..4     9..5     6..1  
+
+tree with node labels for Rod Page's TreeView
+(((2_RNAS1_1, 3_RNAS1_2) 8 , (4_RNAS1_M, 5_RNS1B_R) 9 ) 7 , 1_1SRN_A) 6 ;
+
+Nodes 6 to 9 are ancestral
+
+(1) Marginal reconstruction of ancestral sequences
+(eqn. 4 in Yang et al. 1995 Genetics 141:1641-1650).
+
+Prob distribs at nodes, those with p < 0.001 not listed
+
+Prob distribution at node 6, by site
+
+   site  Freq   Data
+
+      1      1   TSSGG: A(0.066) R(0.001) N(0.004) D(0.001) C(0.000) Q(0.000) E(0.001) G(0.059) H(0.000) I(0.001) L(0.000) K(0.000) M(0.000) F(0.000) P(0.002) S(0.353) T(0.509) W(0.000) Y(0.000) V(0.002) 
+
+Prob distribution at node 7, by site
+
+   site  Freq   Data
+
+      1      1   TSSGG: A(0.077) R(0.000) N(0.002) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.135) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.001) S(0.681) T(0.103) W(0.000) Y(0.000) V(0.001) 
+
+Prob distribution at node 8, by site
+
+   site  Freq   Data
+
+      1      1   TSSGG: A(0.006) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.005) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.984) T(0.005) W(0.000) Y(0.000) V(0.000) 
+
+Prob distribution at node 9, by site
+
+   site  Freq   Data
+
+      1      1   TSSGG: A(0.005) R(0.000) N(0.000) D(0.000) C(0.000) Q(0.000) E(0.000) G(0.982) H(0.000) I(0.000) L(0.000) K(0.000) M(0.000) F(0.000) P(0.000) S(0.012) T(0.001) W(0.000) Y(0.000) V(0.000) 
+
+Prob of best state at each node, listed by site
+
+   site   Freq   Data: 
+
+   1      1   TSSGG: T(0.509) S(0.681) S(0.984) G(0.982) 
+
+Summary of changes along branches.
+Check root of tree for directions of change.
+
+Branch 1:    6..7 
+
+	   1 T 0.509 -> S 0.681
+
+
+Branch 2:    7..8 
+
+
+
+Branch 3:    8..2  (RNAS1_1) 
+
+
+
+Branch 4:    8..3  (RNAS1_2) 
+
+
+
+Branch 5:    7..9 
+
+	   1 S 0.681 -> G 0.982
+
+
+Branch 6:    9..4  (RNAS1_M) 
+
+
+
+Branch 7:    9..5  (RNS1B_R) 
+
+
+
+Branch 8:    6..1  (1SRN_A) 
+
+
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1SRN_A            T
+RNAS1_1           S
+RNAS1_2           S
+RNAS1_M           G
+RNS1B_R           G
+node #6           T
+node #7           S
+node #8           S
+node #9           G
+
+
+Overall accuracy of the 4 ancestral sequences:
+  0.50858  0.68054  0.98436  0.98202
+for a site.
+
+  0.50858  0.68054  0.98436  0.98202
+for the sequence.
+
+
+Counts of changes at sites
+
+   1  TS SG (2)
+
+
+(2) Joint reconstruction of ancestral sequences
+(eqn. 2 in Yang et al. 1995 Genetics 141:1641-1650), using the algorithm of Pupko et al. (2000 Mol Biol Evol 17:890-896),
+modified to generate sub-optimal reconstructions.
+
+Reconstruction (prob.), listed by pattern (use the observed data to find the right site).
+
+Pattern Freq   Data:
+
+   1       1  TSSGG: SSSG (0.340) TSSG (0.307) TTSG (0.095) GGSG (0.056) TGSG (0.050) TASG (0.035) AASG (0.033) ASSG (0.014) AGSG (0.013) SSSS (0.006) SGSG (0.006) AAAG (0.002) NSSG (0.002) GGGG (0.002) PSSG (0.001) NNSG (0.001)  (total  0.965)
+
+
+
+List of extant and reconstructed sequences
+
+     9      1
+
+1SRN_A            T
+RNAS1_1           S
+RNAS1_2           S
+RNAS1_M           G
+RNS1B_R           G
+node #6           S
+node #7           S
+node #8           S
+node #9           G
+
+

@@ -1,0 +1,27 @@
+# PDB= "1DKZA" L_seq=219 DG_wt= -55.7 /L= -0.254 hydro= 0.104
+# 219 residues in PDB sequence, 215 structured 4 disordered
+# Loc.interactions: 0.000 T= 0.50 SC=0.065 SU= 0.065 REM= 2 T_freezing= 1.28
+# 38 stable aligned sequences read in file DNAK_2_MAFFT22.nex.fas Mean DG: -47.54
+# PDB seq in MSA: 1
+# Mapping written in 1DKZA_DNAK_2_MAFFT22.nex.map
+# Mean seq. identity between PDB seq and MSA: 0.569
+# 0 columns in MSA, 0 PDB res. do not have associated col.
+# MSA profiles regularized as f_ia=(n(MSA_ia)+REG*f_a)/N  initial REG=0.000
+# Entropy per site of the alignment: 0.927
+# Regularized entropy per site: 0.927
+# Lambda is obtained maximizing log(likelihood)-Reg*Lambda^2
+# Lambda determined by solving for zero derivative
+# Fix regularization parameter Reg = 1.12e-44
+# KL(Reg.obs,mod): -likelihood(Reg|model)-Entropy(Reg)
+# KL(mod,Reg.obs): -likelihood(model|Reg)-Entropy(mod)
+# Global a.a. frequencies computed from mutation model optimized from the data
+# Nucleotide frequencies:  A 0.374 T 0.196 G 0.246 C 0.184 trasition-transversion ratio: 1.000 CpG ratio: 2.000Double nucleotide mutations: 0.000
+# Number of free parameters: 4+1
+# Adopted substitution matrix: JTT
+# Model Lambda0 Lambda1 lik(MSA) KL(mod,reg.obs) KL(reg.obs,mod) -score KL(mod,mut) entropy(mod) DG Tf h
+mut	0.0000	0.0000	-2.757	1.830	inf	inf	0.000	2.769	53.4	2.06	0.109
+WT	0.8997	0.0000	-2.572	1.646	inf	inf	0.181	2.581	-117.1	2.52	0.145
+nat	0.7500	0.0000	-15.871	5.155	inf	inf	-75.260	1.111	-2893.0	0.00	0.208
+MF	0.7500	0.0000	-15.815	5.091	inf	inf	-75.201	0.900	-12.5	2.08	0.089
+# Optimal model:
+mut	1.0000	0.0000	-15.828	5.111	inf	inf	nan	1.216	-38.5	4.63	0.162
