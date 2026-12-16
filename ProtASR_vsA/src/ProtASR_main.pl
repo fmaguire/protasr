@@ -561,7 +561,7 @@ while (<FROM>)
             #}
 
 		# Optimize OPT_REG? (1=Yes default) (if MEANFIELD=1)
-		if ($_ =~ /^OPT_REG=/) 
+		if ($_ =~ /^\*OPT_REG=/)
 			{
 			($OPT_REG_init, $OPT_REG) = split(/=/, $_);
 			$OPT_REG =~ s/\n//g; # remove the end of line
@@ -596,7 +596,7 @@ while (<FROM>)
 			
 	
 		# REG. Regularization parameter. if OPT_REG=0, starting value if OPT_REG=1
-		if ($_ =~ /^REG=/) 
+		if ($_ =~ /^\*REG=/)
 			{
 			($REG_init, $REG) = split(/=/, $_);
 			$REG =~ s/\n//g; # remove the end of line
