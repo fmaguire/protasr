@@ -27,3 +27,10 @@ src/*.pl
 # Note: a run writes a RESULTS folder in its own working directory. That is not
 # ignored here, because the RESULTS folders under examples/ are committed as the
 # reference output of each example.
+
+# Scratch files codeml writes in its working directory
+rst
+rst1
+rub
+2base.t
+lnf

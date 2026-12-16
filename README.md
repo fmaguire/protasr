@@ -1,5 +1,7 @@
 # ProtASR 2.5
 
+[![CI](https://github.com/fmaguire/protasr/actions/workflows/ci.yml/badge.svg)](https://github.com/fmaguire/protasr/actions/workflows/ci.yml)
+
 ProtASR is an evolutionary framework to reconstruct ancestral protein sequences accounting for structural constraints.
 
 Protein evolution is influenced by protein structure. However, most current phylogenetic frameworks do not implement structurally constrained substitution models of evolution due to their mathematical complexity.
@@ -62,6 +64,29 @@ To analyse your own data, replace the example input files with:
 - a PDB file (for SCS models)
 
 Each run deletes any existing `RESULTS` folder, so rename it first to keep earlier results.
+
+## Tests
+
+`tests/` holds the checks that CI runs, and they work the same way on your own machine:
+
+```bash
+sh tests/build.sh                     # compile, and check both programs run here
+sh tests/run_example.sh Rubredoxins   # run one example, compare with its reference output
+sh tests/run_example.sh               # list the available examples
+```
+
+`run_example.sh` runs the example in a scratch directory and compares two files with the
+reference output committed under `examples/`:
+
+| File | Contents |
+| --- | --- |
+| `RESULTS/InferredAncestralProteins.txt` | the reconstructed ancestral sequences |
+| `RESULTS/LocalResultsLikelihood.txt` | the per-site and total likelihoods |
+
+A run is deterministic, so these are reproduced exactly. The rest of `RESULTS/` is
+intermediate output from `Prot_evol` and `codeml`, some of it recording timings and paths,
+so it is not compared. If you change the models or the pipeline on purpose, regenerate the
+reference output and commit it along with the change.
 
 ## Documentation
 

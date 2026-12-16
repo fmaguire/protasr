@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Cheap and fast, so a typo in the driver is reported in seconds rather than
+  # after a build and eight runs.
+  perl-syntax:
+    name: Perl syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: perl -c every script
+        run: |
+          status=0
+          for f in src/ProtASR_main.pl src/Scripts/*.pl; do
+            if perl -c "$f"; then echo "ok   $f"; else echo "FAIL $f"; status=1; fi
+          done
+          exit $status
+
+  build:
+    name: Build (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          cc --version
+          make --version | head -1
+          perl --version | sed -n 2p
+
+      - name: Build
+        run: sh tests/build.sh
+
+      # One short example, so a build break and a run break are told apart
+      # quickly and on both platforms. The full set runs in the job below.
+      - name: Smoke test
+        run: sh tests/run_example.sh Rubredoxins
+
+  examples:
+    name: ${{ matrix.example }}
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        example:
+          - Cytochrome_P450
+          - DNAK
+          - Glucokinases
+          - Homogentisate_1-2-dioxygenases
+          - PancreaticRibonucleases
+          - Rubredoxins
+          - TRPA
+          - TRXB
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: sh tests/build.sh
+
+      # Compares the ancestral sequences and the likelihoods against the
+      # reference output committed under examples/.
+      - name: Run and compare with the reference output
+        run: sh tests/run_example.sh ${{ matrix.example }}

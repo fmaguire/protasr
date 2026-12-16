@@ -39,7 +39,9 @@ OBJ=Prot_evol.o REM.o meanfield.o meta_meanfield.o random3.o  \
 # Compiler flags
 CC=gcc
 # CFLAGS= -O2
-CFLAGS= -Wall -std=c99 -pedantic -g -pg -D_FILE_OFFSET_BITS=64 -D_LARGE_FILE_SOURCE
+# No -pg: it only emits profiling instrumentation, which nothing here uses, and
+# clang rejects it outright on macOS. Removing it leaves the results unchanged.
+CFLAGS= -Wall -std=c99 -pedantic -g -D_FILE_OFFSET_BITS=64 -D_LARGE_FILE_SOURCE
 #-fbounds-check 
 LDFLAGS=-lm -lg2c
 LDFLAGS=-lm -L/usr/lib64/libg2c.so.0.0.0
