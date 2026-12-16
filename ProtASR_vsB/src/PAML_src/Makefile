@@ -1,7 +1,12 @@
 PRGS =  baseml codeml basemlg mcmctree pamp evolver yn00 chi2 
 CC = cc # cc, gcc, cl
 
-CFLAGS = -O4 -funroll-loops -fomit-frame-pointer -finline-functions
+#   -fcommon: paml.h gives tentative definitions of SeqTypes/OutTreeOptions in a
+#   header used by two translation units; GCC >= 10 defaults to -fno-common and
+#   fails to link with "multiple definition of OutTreeOptions".
+#   -Wno-error=incompatible-pointer-types: treesub.c passes char** to printsma(),
+#   which expects unsigned char**; GCC >= 14 makes this an error (basemlg only).
+CFLAGS = -O4 -funroll-loops -fomit-frame-pointer -finline-functions -fcommon -Wno-error=incompatible-pointer-types
 
 #MAC OSX G5:
 #CFLAGS = -mcpu=G5 -O4 -funroll-loops -fomit-frame-pointer -finline-functions
