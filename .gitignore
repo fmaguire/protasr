@@ -1,0 +1,29 @@
+# macOS directory metadata
+.DS_Store
+
+# Build output. The programs are built from src/ with "make all"; compiled
+# copies must not be committed, because make skips rebuilding a target that is
+# newer than its sources, which silently leaves a stale binary in place.
+*.o
+src/Prot_evol
+src/codeml
+src/Prot_evol_src/Prot_evol
+src/PAML_src/baseml
+src/PAML_src/basemlg
+src/PAML_src/chi2
+src/PAML_src/codeml
+src/PAML_src/evolver
+src/PAML_src/infinitesites
+src/PAML_src/mcmctree
+src/PAML_src/pamp
+src/PAML_src/yn00
+
+# Files that "make all" copies into src/ before a run
+src/*.dat
+src/structures.in
+src/*.pl
+!src/ProtASR_main.pl
+
+# Note: a run writes a RESULTS folder in its own working directory. That is not
+# ignored here, because the RESULTS folders under examples/ are committed as the
+# reference output of each example.
