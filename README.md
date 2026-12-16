@@ -1,36 +1,90 @@
+# ProtASR 2.5
+
 ProtASR is an evolutionary framework to reconstruct ancestral protein sequences accounting for structural constraints.
 
-It is known that protein evolution is influenced by the protein structure. However, most of current phylogenetic frameworks do not implement structurally constrained substitution models of evolution due to their mathematical complexity.
+Protein evolution is influenced by protein structure. However, most current phylogenetic frameworks do not implement structurally constrained substitution models of evolution due to their mathematical complexity.
 
-We have recently developed a set of structurally constrained substitution (SCS) models of protein evolution that consider positive and negative design and that can generate site-specific evolutionary parameters for a likelihood function. We already found that SCS models can better fit real protein evolution with respect to the traditional empirical substitution models in terms of maximum likelihood (AIC criterion) and amino acid distribution across sites.
+We have developed a set of structurally constrained substitution (SCS) models of protein evolution that consider positive and negative design and that can generate site-specific evolutionary parameters for a likelihood function. We found that SCS models can fit real protein evolution better than the traditional empirical substitution models in terms of maximum likelihood (AIC criterion) and amino acid distribution across sites.
 
-ProtASR applies these SCS models to perform a fast and accurate inference of ancestral protein sequences, hence accounting for structural constrains. ProtASR, through the implemented SCS models, can generate ancestral proteins that are more realistic than proteins generated with empirical substitution models and other SCS models.
+ProtASR applies these SCS models to perform a fast and accurate inference of ancestral protein sequences. The resulting ancestral proteins are more realistic than those generated with empirical substitution models and other SCS models.
 
+## Versions
 
-To download ProtASR we recommend using the Chrome browser. Then go to "releases" and click on the desired files. The latest release is "ProtASR2.2.zip", which outperformed the previous releases (also available) through novel SCS models: https://github.com/MiguelArenas/protasr/releases/download/v2.2/ProtASR2.2.zip 
+| Version | Use when |
+| --- | --- |
+| **A** (`ProtASR_vsA`) | The alignment has the same length as the PDB sequence. |
+| **B** (`ProtASR_vsB`) | The alignment length differs from the PDB sequence, but one sequence of the alignment is the PDB sequence (gaps can be included). |
 
+Each version has the same layout:
 
-The package includes source code and executable files, detailed documentation, several practical examples with both input and output files.
-ProtASR is freely available and open-source.
-The specific package ProtASR2.5.zip is provided to allow compilation with some compilers.
+| Folder | Contents |
+| --- | --- |
+| `src/` | Source code and scripts |
+| `bin/` | Prebuilt copies for Debian Linux and Mac OS X 10.10.5 |
+| `examples/` | Practical examples with input and output files |
 
+## Installation
 
-References
+ProtASR runs on the command line of Linux or Mac OS. It requires Perl, `make` and a C compiler.
 
-Arenas M, Weber CC, Liberles D, Bastolla U. 2017. ProtASR: An Evolutionary Framework for Ancestral Protein Reconstruction with Selection on Folding Stability. Systematic Biology, 66(6):1054-1064. https://academic.oup.com/sysbio/article/66/6/1054/2840014
+Clone this repository, or download a release from the [upstream releases page](https://github.com/MiguelArenas/protasr/releases). The latest release, version 2.5, was provided to allow compilation with some compilers.
 
-Arenas M & Bastolla U. 2020. ProtASR2: Ancestral Reconstruction of Protein Sequences accounting for Folding Stability. Methods in Ecology and Evolution. 11:248–257. https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13341
+The makefiles use `gcc` for Prot_evol and `cc` for PAML. To use a different compiler, change `CC` in `Prot_evol_src/makefile` and `PAML_src/Makefile`.
 
+## Quick start
 
+ProtASR runs from a working directory that holds both the program and your input files. For example, to run the `Rubredoxins` example with version A:
 
-Funding and acknowledgments
+```sh
+mkdir my_run
+cp -r ProtASR_vsA/src/* my_run/
+cp ProtASR_vsA/examples/Rubredoxins_Input/* my_run/
+cd my_run
+make all
+perl ProtASR_main.pl Settings.txt
+```
+
+Results are written to `my_run/RESULTS`. The ancestral sequences are in `InferredAncestralProteins.txt`.
+
+To analyse your own data, replace the example input files with:
+
+- `Settings.txt`, which holds the parameters
+- an alignment in Nexus format that includes a rooted tree in Newick format
+- a PDB file (for SCS models)
+
+Each run deletes any existing `RESULTS` folder, so rename it first to keep earlier results.
+
+## Documentation
+
+- [Manual](doc/manual.md): settings, input formats, output files and troubleshooting. We recommend reading it before using ProtASR.
+- [Annotated example run](doc/example-run.md): what ProtASR prints at each step.
+- [Prot_evol](ProtASR_vsA/src/Prot_evol_src/README.md): the program that computes the SCS models.
+- [PAML compilation notes](ProtASR_vsA/src/PAML_src/README.md)
+
+## References
+
+- Arenas M, Weber CC, Liberles D, Bastolla U. 2017. ProtASR: An Evolutionary Framework for Ancestral Protein Reconstruction with Selection on Folding Stability. *Systematic Biology*, 66(6):1054–1064. <https://academic.oup.com/sysbio/article/66/6/1054/2840014>
+- Arenas M, Bastolla U. 2020. ProtASR2: Ancestral Reconstruction of Protein Sequences accounting for Folding Stability. *Methods in Ecology and Evolution*, 11:248–257. <https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13341>
+
+## Help
+
+Do not hesitate to contact us with any question:
+
+- Miguel Arenas: <miguelmmmab@gmail.com>, <marenas@uvigo.es>
+- Ugo Bastolla: <ubastolla@cbm.csic.es>
+
+## Funding and acknowledgments
 
 This work was supported by:
+
 - Portuguese Government through the FCT Starting grant [IF/00955/2014] to M.A.
-- Spanish Ministery of Economy and Competitivity through the grants [BFU-40020 and BIO2016-79043-P, JCI-2011-10452 and RYC-2015-18241] and Xunta de Galicia grant [ED431F 2018/08].
+- Spanish Ministry of Economy and Competitiveness through the grants [BFU-40020 and BIO2016-79043-P, JCI-2011-10452 and RYC-2015-18241] and Xunta de Galicia grant [ED431F 2018/08].
 - EMBO Short-Term Fellowship [ASTF 367-2013].
 
+## License
 
-Help
+This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
 
-Do not hesitate to contact us (miguelmmmab@gmail.com) for any question.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+A copy of version 3 of the license is included in [license/gpl-3.0.md](license/gpl-3.0.md). You can also write to the Free Software Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
